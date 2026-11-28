@@ -2,6 +2,8 @@ version: 1
 auth:
   huggingface:
     token_env: HF_TOKEN
+  github:
+    token_env: GITHUB_TOKEN
 env: 
   GITHUB_TOKEN: GITHUB_TOKEN
 git_repos:
@@ -32,3 +34,5 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_fairy_julia.safetensors
   - url: https://huggingface.co/develephant/eve-loras/resolve/main/loras/lora_la_bonita.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_la_bonita.safetensors
+post_commands:
+  - "cd ${WORKSPACE:-/workspace}/ComfyUI && hf buckets sync hf://buckets/develephant/eve-nodes ."
