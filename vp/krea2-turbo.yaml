@@ -10,11 +10,11 @@ git_repos:
     post_commands:
       - "uv pip install --no-cache --python /venv/main/bin/python -r requirements.txt"   
 downloads:
-  - url: https://huggingface.co/develephant/Qwen/resolve/main/Turbo/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors
-  - url: https://huggingface.co/develephant/Qwen/resolve/main/Turbo/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors
-  - url: https://huggingface.co/develephant/Qwen/resolve/main/Turbo/text_encoders/qwen3vl_8b_int8_convrot.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3vl_8b_int8_convrot.safetensors
-  - url: https://huggingface.co/develephant/Qwen/resolve/main/Turbo/vae/qwen_image_2.1_vae_bf16.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/qwen_image_2.1_vae_bf16.safetensors
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/krea2_turbo_int8_convrot.safetensors
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/loras/krea2_style_reference.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/krea2_style_reference.safetensors
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3vl_4b_fp8_scaled.safetensors
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/vae/qwen_image_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/qwen_image_vae.safetensors
