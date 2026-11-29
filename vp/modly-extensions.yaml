@@ -1,0 +1,17 @@
+# MODLY_EXTENSIONS_MANIFEST — point this env var at a raw URL hosting a file
+# like this one (e.g. a gist or repo you control). The server syncs the listed
+# extensions on every boot and on demand via `modly-ctl sync-extensions`.
+version: 1
+extensions:
+  # Starter image-to-3D model — installed on first boot. Swap for another
+  # model extension if you prefer.
+  - url: https://github.com/lightningpixel/modly-hunyuan3d-mini-extension
+    update: auto        # auto (default) | pin — pin installs once, never updates
+
+  # Installs on first boot; reinstalled whenever the repo's HEAD commit moves.
+  # - url: https://github.com/your-user/modly-your-extension
+  #   update: auto
+
+  # Skipped entirely — kept here as a placeholder or to disable temporarily.
+  # - url: https://github.com/your-user/modly-other-extension
+  #   enabled: false
