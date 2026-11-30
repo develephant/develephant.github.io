@@ -2,11 +2,7 @@ version: 1
 auth:
   huggingface:
     token_env: HF_TOKEN
-env: 
-  GITHUB_TOKEN: GITHUB_TOKEN
 git_repos:
-  - url: https://github.com/develephant/ComfyUI-Eve-Nodes.git
-    dest: "${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI-Eve-Nodes"
   - url: https://github.com/city96/ComfyUI-GGUF.git
     dest: "${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI-GGUF"
     post_commands:
@@ -22,3 +18,9 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors
   - url: https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_fl2v_turbo_8step_v1.2_768p_comfyui_bf16.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/minimax_h3_fl2v_turbo_8step_v1.2_768p_comfyui_bf16.safetensors
+post_commands:
+  - "cd ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes"
+  - "mkdir -p ./ComfyUI-Eve-Nodes"
+  - "cd ./ComfyUI-Eve-Nodes"
+  - "hf buckets sync hf://buckets/develephant/ComfyUI-Eve-Nodes ."
+  - "echo synced"
