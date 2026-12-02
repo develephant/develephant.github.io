@@ -34,5 +34,5 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_fairy_julia.safetensors
   - url: https://huggingface.co/develephant/eve-loras/resolve/main/loras/lora_la_bonita.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_la_bonita.safetensors
-post_commands:
-  - "cd ${WORKSPACE:-/workspace}/ComfyUI && hf buckets sync hf://buckets/develephant/eve-nodes ."
+# post_commands:
+#   - "cd ${WORKSPACE:-/workspace}/ComfyUI && hf buckets sync hf://buckets/develephant/eve-nodes ."
