@@ -1,7 +1,0 @@
-version: 1
-auth:
-  huggingface:
-    token_env: HF_TOKEN
-downloads:
-  - url: https://huggingface.co/develephant/eve-loras/resolve/main/loras/lora_la_bonita.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_la_bonita.safetensors
