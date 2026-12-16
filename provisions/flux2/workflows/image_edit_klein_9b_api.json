@@ -1,0 +1,305 @@
+{
+  "1033": {
+    "inputs": {
+      "image": "Screenshot 2026-10-15 032406.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "1034": {
+    "inputs": {
+      "images": [
+        "1032:354",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "1032:350": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:351": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1032:363",
+        0
+      ],
+      "height": [
+        "1032:363",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:352": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1032:356",
+        0
+      ],
+      "positive": [
+        "1032:366",
+        0
+      ],
+      "negative": [
+        "1032:364",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:353": {
+    "inputs": {
+      "noise": [
+        "1032:355",
+        0
+      ],
+      "guider": [
+        "1032:352",
+        0
+      ],
+      "sampler": [
+        "1032:350",
+        0
+      ],
+      "sigmas": [
+        "1032:351",
+        0
+      ],
+      "latent_image": [
+        "1032:361",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:354": {
+    "inputs": {
+      "samples": [
+        "1032:353",
+        0
+      ],
+      "vae": [
+        "1032:360",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:355": {
+    "inputs": {
+      "noise_seed": 272937535992043
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:356": {
+    "inputs": {
+      "unet_name": "flux-2-klein-4b.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:357": {
+    "inputs": {
+      "clip_name": "qwen_3_4b_fp4_flux2.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:358": {
+    "inputs": {
+      "text": "take the idea of \"Cirque du Soleil\" and reimagination it with animals. The image should be vibrant and fill with activity. Use a toon style filter on the image.",
+      "clip": [
+        "1032:357",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:359": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1032:357",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:360": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:361": {
+    "inputs": {
+      "width": [
+        "1032:363",
+        0
+      ],
+      "height": [
+        "1032:363",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:362": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 0.5,
+      "resolution_steps": 1,
+      "image": [
+        "1033",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:363": {
+    "inputs": {
+      "image": [
+        "1032:362",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:364": {
+    "inputs": {
+      "conditioning": [
+        "1032:359",
+        0
+      ],
+      "latent": [
+        "1032:365",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:365": {
+    "inputs": {
+      "pixels": [
+        "1032:362",
+        0
+      ],
+      "vae": [
+        "1032:360",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1032:366": {
+    "inputs": {
+      "conditioning": [
+        "1032:358",
+        0
+      ],
+      "latent": [
+        "1032:365",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+version: 1
+auth:
+  huggingface:
+    token_env: HF_TOKEN
+  git:
+    token_env: GIT_TOKEN
+git_repos:
+  - url: https://github.com/develephant/vast-provisions.git
+    dest: /opt/instance-tools/provisioner/vast-provisions
+downloads:
+  - url: https://huggingface.co/develephant/eve-loras/resolve/main/loras/lora_la_bonita.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_la_bonita.safetensors

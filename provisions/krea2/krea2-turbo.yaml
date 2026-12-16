@@ -1,0 +1,37 @@
+version: 1
+auth:
+  huggingface:
+    token_env: HF_TOKEN
+git_repos:
+  - url: https://github.com/lbouaraba/comfyui-krea2edit.git
+    dest: "${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/comfyui-krea2edit"
+  - url: https://github.com/mercu-lore/-Multiple-Angle-Camera-Control.git
+    dest: "${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/-Multiple-Angle-Camera-Control"
+  - url: https://github.com/Chaoses-Ib/ComfyUI_Ib_CustomNodes.git
+    dest: "${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI_Ib_CustomNodes"
+    post_commands:
+      - "uv pip install --no-cache --python /venv/main/bin/python -r requirements.txt" 
+downloads:
+  # Models
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/krea2_turbo_int8_convrot.safetensors
+  # Loras
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/loras/krea2_identity_edit_v1_2.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/krea2_identity_edit_v1_2.safetensors
+  # Text encoders
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3vl_4b_fp8_scaled.safetensors
+  # VAE
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/vae/qwen_image_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/qwen_image_vae.safetensors
+  # Background removal
+  - url: https://huggingface.co/develephant/Comfy/resolve/main/background_removal/birefnet.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/background_removal/birefnet.safetensors
+  # Workflow
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/krea2_playground_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/krea2_playground_job.json
+  - url: https://huggingface.co/develephant/Krea2/resolve/main/krea2_shots_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/krea2_shots_job.json
+  # Eve
+  - url: https://huggingface.co/develephant/Eve-Nodes
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Nodes
