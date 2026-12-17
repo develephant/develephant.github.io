@@ -45,3 +45,5 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/video_minimax_h3_i2v_job.json
   - url: https://develephant.com/provisions/minimax/workflows/minimax_continuous_video_job.json
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_continuous_video_job.json
+
+
