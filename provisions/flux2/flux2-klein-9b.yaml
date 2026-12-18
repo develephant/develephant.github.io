@@ -5,26 +5,55 @@ auth:
 git_repos:
   - url: https://github.com/Chaoses-Ib/ComfyUI_Ib_CustomNodes.git
     dest: "${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI_Ib_CustomNodes"
-    post_commands:
-      - "uv pip install --no-cache --python /venv/main/bin/python -r requirements.txt" 
 downloads:
+  # Models
   - url: https://huggingface.co/develephant/Flux2/resolve/main/diffusion_models/flux-2-klein-9b.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/flux-2-klein-9b.safetensors
-  - url: https://huggingface.co/lovis93/Flux-2-Multi-Angles-LoRA-v2/resolve/main/flux-multi-angles-v2-72poses-comfy.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/flux-multi-angles-v2-72poses-comfy.safetensors
+  # VAE
   - url: https://huggingface.co/develephant/Flux2/resolve/main/vae/full_encoder_small_decoder.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/full_encoder_small_decoder.safetensors
+  # Background removal
   - url: https://huggingface.co/develephant/Comfy/resolve/main/background_removal/birefnet.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/background_removal/birefnet.safetensors
-  - url: https://huggingface.co/develephant/Flux2/resolve/main/text_encoders/qwen_3_8b_fp8mixed.safetensors
+  # Text encoders
+  - url: https://huggingface.co/DreamFast/qwen3-8b-heretic/resolve/main/comfyui/qwen3-8b-heretic_int8.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-8b-heretic_int8.safetensors
+  - url: https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/resolve/main/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen_3_8b_fp8mixed.safetensors
-  - url: https://huggingface.co/develephant/Flux2/resolve/main/text_encoders/qwen3-4b-heretic_int8.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_int8.safetensors
+  # Alt
   - url: https://huggingface.co/develephant/Flux2/resolve/main/diffusion_models/fuxCapacityNSFWFluxBaseModel_v03Fp8Unet.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/fuxCapacityNSFWFluxBaseModel_v03Fp8Unet.safetensors
+  # Upscaler
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/upscale_models/RealESRGAN_x2plus.pth
+    dest: "${WORKSPACE:-/workspace}/ComfyUI/models/upscale_models/RealESRGAN_x2plus.pth"
+  # ZImage
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/zImageTurboNSFW_82BF16FP8.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/zImageTurboNSFW_82BF16FP8.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/Z-Image_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/Z-Image_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/Z-Image_half_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/Z-Image_half_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/Z-Image_clear_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/Z-Image_clear_vae.safetensors
   # Eve
   - url: https://huggingface.co/develephant/Eve-Nodes
     dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Nodes
   - url: https://huggingface.co/develephant/Eve-Click
     dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Click
-
+  # Workflows
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/character_clear_background_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/character_clear_background_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/character_shop_flux2_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/character_shop_flux2_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/flux_character_doing_things_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/flux_character_doing_things_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/minimax_five_image_in_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_five_image_in_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/movie_bundler_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/movie_bundler_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/storytime_flux_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/storytime_flux_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/image_edit_klein_9b_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/image_edit_klein_9b_job.json
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/builder_flux.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/builder_flux.json
