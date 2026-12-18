@@ -19,13 +19,9 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors
   - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors
-  - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_sol_vae_int8_convrot.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/minimax_h3_sol_vae_int8_convrot.safetensors
   # Loras
-  - url: https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/minimax_h3_ref2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors
-  - url: https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion/resolve/main/minimax_h3_ref2v_turbo_fusion_4step_v1.0_comfyui.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/minimax_h3_ref2v_turbo_fusion_4step_v1.0_comfyui.safetensors
+  - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/pika_h3_flex_fl2va_v1_bf16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/pika_h3_flex_fl2va_v1_bf16.safetensors
   # Upscaler
   - url: https://huggingface.co/develephant/ZImage/resolve/main/models/upscale_models/RealESRGAN_x2plus.pth
     dest: "${WORKSPACE:-/workspace}/ComfyUI/models/upscale_models/RealESRGAN_x2plus.pth"
@@ -59,4 +55,16 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_h3_r2v_job.json 
   - url: https://develephant.com/provisions/minimax/workflows/video_minimax_h3_i2v_job.json
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/video_minimax_h3_i2v_job.json
+  - url: https://develephant.com/provisions/minimax/workflows/minimax_nine_panel_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_nine_panel_job.json
+  - url: https://develephant.com/provisions/minimax/workflows/minimax_six_panel_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_six_panel_job.json
+  - url: https://develephant.com/provisions/minimax/workflows/minimax_environment_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_environment_job.json
+  - url: https://develephant.com/provisions/minimax/workflows/first_frame_automation_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/first_frame_automation_job.json
+  - url: https://develephant.com/provisions/minimax/workflows/minimax_five_image_in_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_five_image_in_job.json
+
+
 
