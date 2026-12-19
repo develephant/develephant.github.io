@@ -1,0 +1,2390 @@
+{
+  "1032": {
+    "inputs": {
+      "images": [
+        "1031:826",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1033": {
+    "inputs": {
+      "images": [
+        "1031:370",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1034": {
+    "inputs": {
+      "images": [
+        "1031:389",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1035": {
+    "inputs": {
+      "images": [
+        "1031:410",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1036": {
+    "inputs": {
+      "images": [
+        "1031:847",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1046": {
+    "inputs": {
+      "image": "ComfyUI_temp_mpahv_00009_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1942": {
+    "inputs": {},
+    "class_type": "Node_Outfits",
+    "_meta": {
+      "title": "Eve Outfits"
+    }
+  },
+  "1944": {
+    "inputs": {},
+    "class_type": "Node_Outfits",
+    "_meta": {
+      "title": "Eve Outfits"
+    }
+  },
+  "1945": {
+    "inputs": {},
+    "class_type": "Node_Outfits",
+    "_meta": {
+      "title": "Eve Outfits"
+    }
+  },
+  "1946": {
+    "inputs": {},
+    "class_type": "Node_Outfits",
+    "_meta": {
+      "title": "Eve Outfits"
+    }
+  },
+  "1947": {
+    "inputs": {},
+    "class_type": "Node_Outfits",
+    "_meta": {
+      "title": "Eve Outfits"
+    }
+  },
+  "1949": {
+    "inputs": {
+      "images": [
+        "1948:65",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1969": {
+    "inputs": {
+      "images": [
+        "1968:1953",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:410": {
+    "inputs": {
+      "filename_prefix": "outfit",
+      "images": [
+        "1031:409:396",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:409:392": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:393": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1031:409:405",
+        0
+      ],
+      "height": [
+        "1031:409:405",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:394": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1031:409:398",
+        0
+      ],
+      "positive": [
+        "1031:409:408",
+        0
+      ],
+      "negative": [
+        "1031:409:406",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:395": {
+    "inputs": {
+      "noise": [
+        "1031:409:397",
+        0
+      ],
+      "guider": [
+        "1031:409:394",
+        0
+      ],
+      "sampler": [
+        "1031:409:392",
+        0
+      ],
+      "sigmas": [
+        "1031:409:393",
+        0
+      ],
+      "latent_image": [
+        "1031:409:403",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:396": {
+    "inputs": {
+      "samples": [
+        "1031:409:395",
+        0
+      ],
+      "vae": [
+        "1031:409:402",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:397": {
+    "inputs": {
+      "noise_seed": 529668072759383
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:398": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:399": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:400": {
+    "inputs": {
+      "text": [
+        "1031:412",
+        0
+      ],
+      "clip": [
+        "1031:409:399",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:401": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1031:409:399",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:402": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:403": {
+    "inputs": {
+      "width": [
+        "1031:409:405",
+        0
+      ],
+      "height": [
+        "1031:409:405",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:404": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 0.5,
+      "resolution_steps": 1,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:405": {
+    "inputs": {
+      "image": [
+        "1031:409:404",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:406": {
+    "inputs": {
+      "conditioning": [
+        "1031:409:401",
+        0
+      ],
+      "latent": [
+        "1031:409:407",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:407": {
+    "inputs": {
+      "pixels": [
+        "1031:409:404",
+        0
+      ],
+      "vae": [
+        "1031:409:402",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:409:408": {
+    "inputs": {
+      "conditioning": [
+        "1031:409:400",
+        0
+      ],
+      "latent": [
+        "1031:409:407",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:371": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:372": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1031:388:384",
+        0
+      ],
+      "height": [
+        "1031:388:384",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:373": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1031:388:377",
+        0
+      ],
+      "positive": [
+        "1031:388:387",
+        0
+      ],
+      "negative": [
+        "1031:388:385",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:374": {
+    "inputs": {
+      "noise": [
+        "1031:388:376",
+        0
+      ],
+      "guider": [
+        "1031:388:373",
+        0
+      ],
+      "sampler": [
+        "1031:388:371",
+        0
+      ],
+      "sigmas": [
+        "1031:388:372",
+        0
+      ],
+      "latent_image": [
+        "1031:388:382",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:375": {
+    "inputs": {
+      "samples": [
+        "1031:388:374",
+        0
+      ],
+      "vae": [
+        "1031:388:381",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:376": {
+    "inputs": {
+      "noise_seed": 529668072759383
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:377": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:378": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:379": {
+    "inputs": {
+      "text": [
+        "1031:391",
+        0
+      ],
+      "clip": [
+        "1031:388:378",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:380": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1031:388:378",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:381": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:382": {
+    "inputs": {
+      "width": [
+        "1031:388:384",
+        0
+      ],
+      "height": [
+        "1031:388:384",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:383": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 0.5,
+      "resolution_steps": 1,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:384": {
+    "inputs": {
+      "image": [
+        "1031:388:383",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:385": {
+    "inputs": {
+      "conditioning": [
+        "1031:388:380",
+        0
+      ],
+      "latent": [
+        "1031:388:386",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:386": {
+    "inputs": {
+      "pixels": [
+        "1031:388:383",
+        0
+      ],
+      "vae": [
+        "1031:388:381",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:388:387": {
+    "inputs": {
+      "conditioning": [
+        "1031:388:379",
+        0
+      ],
+      "latent": [
+        "1031:388:386",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:389": {
+    "inputs": {
+      "filename_prefix": "outfit",
+      "images": [
+        "1031:388:375",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:391": {
+    "inputs": {
+      "string_a": [
+        "1945",
+        0
+      ],
+      "string_b": [
+        "1031:390",
+        1
+      ],
+      "delimiter": ". "
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:412": {
+    "inputs": {
+      "string_a": [
+        "1944",
+        0
+      ],
+      "string_b": [
+        "1031:411",
+        1
+      ],
+      "delimiter": ". "
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:369:350": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:351": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1031:369:363",
+        0
+      ],
+      "height": [
+        "1031:369:363",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:352": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1031:369:356",
+        0
+      ],
+      "positive": [
+        "1031:369:366",
+        0
+      ],
+      "negative": [
+        "1031:369:364",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:353": {
+    "inputs": {
+      "noise": [
+        "1031:369:355",
+        0
+      ],
+      "guider": [
+        "1031:369:352",
+        0
+      ],
+      "sampler": [
+        "1031:369:350",
+        0
+      ],
+      "sigmas": [
+        "1031:369:351",
+        0
+      ],
+      "latent_image": [
+        "1031:369:361",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:354": {
+    "inputs": {
+      "samples": [
+        "1031:369:353",
+        0
+      ],
+      "vae": [
+        "1031:369:360",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:355": {
+    "inputs": {
+      "noise_seed": 529668072759383
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:356": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:357": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:358": {
+    "inputs": {
+      "text": [
+        "1031:368",
+        0
+      ],
+      "clip": [
+        "1031:369:357",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:359": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1031:369:357",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:360": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:361": {
+    "inputs": {
+      "width": [
+        "1031:369:363",
+        0
+      ],
+      "height": [
+        "1031:369:363",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:362": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 0.5,
+      "resolution_steps": 1,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:363": {
+    "inputs": {
+      "image": [
+        "1031:369:362",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:364": {
+    "inputs": {
+      "conditioning": [
+        "1031:369:359",
+        0
+      ],
+      "latent": [
+        "1031:369:365",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:365": {
+    "inputs": {
+      "pixels": [
+        "1031:369:362",
+        0
+      ],
+      "vae": [
+        "1031:369:360",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:369:366": {
+    "inputs": {
+      "conditioning": [
+        "1031:369:358",
+        0
+      ],
+      "latent": [
+        "1031:369:365",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:370": {
+    "inputs": {
+      "filename_prefix": "outfit",
+      "images": [
+        "1031:369:354",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:367": {
+    "inputs": {
+      "horizontal_angle": 0,
+      "vertical_angle": 0,
+      "zoom": 5,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "CameraAngle",
+    "_meta": {
+      "title": "Compose Camera Angle Prompt",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:390": {
+    "inputs": {
+      "horizontal_angle": 0,
+      "vertical_angle": 0,
+      "zoom": 5,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "CameraAngle",
+    "_meta": {
+      "title": "Compose Camera Angle Prompt",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:411": {
+    "inputs": {
+      "horizontal_angle": 0,
+      "vertical_angle": 0,
+      "zoom": 5,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "CameraAngle",
+    "_meta": {
+      "title": "Compose Camera Angle Prompt",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:368": {
+    "inputs": {
+      "string_a": [
+        "1942",
+        0
+      ],
+      "string_b": [
+        "1031:367",
+        1
+      ],
+      "delimiter": ". "
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:826": {
+    "inputs": {
+      "filename_prefix": "outfit",
+      "images": [
+        "1031:827:813",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:827:809": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:810": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1031:827:822",
+        0
+      ],
+      "height": [
+        "1031:827:822",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:811": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1031:827:815",
+        0
+      ],
+      "positive": [
+        "1031:827:825",
+        0
+      ],
+      "negative": [
+        "1031:827:823",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:812": {
+    "inputs": {
+      "noise": [
+        "1031:827:814",
+        0
+      ],
+      "guider": [
+        "1031:827:811",
+        0
+      ],
+      "sampler": [
+        "1031:827:809",
+        0
+      ],
+      "sigmas": [
+        "1031:827:810",
+        0
+      ],
+      "latent_image": [
+        "1031:827:820",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:813": {
+    "inputs": {
+      "samples": [
+        "1031:827:812",
+        0
+      ],
+      "vae": [
+        "1031:827:819",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:814": {
+    "inputs": {
+      "noise_seed": 529668072759383
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:815": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:816": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:817": {
+    "inputs": {
+      "text": [
+        "1031:829",
+        0
+      ],
+      "clip": [
+        "1031:827:816",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:818": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1031:827:816",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:819": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:820": {
+    "inputs": {
+      "width": [
+        "1031:827:822",
+        0
+      ],
+      "height": [
+        "1031:827:822",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:821": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 0.5,
+      "resolution_steps": 1,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:822": {
+    "inputs": {
+      "image": [
+        "1031:827:821",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:823": {
+    "inputs": {
+      "conditioning": [
+        "1031:827:818",
+        0
+      ],
+      "latent": [
+        "1031:827:824",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:824": {
+    "inputs": {
+      "pixels": [
+        "1031:827:821",
+        0
+      ],
+      "vae": [
+        "1031:827:819",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:827:825": {
+    "inputs": {
+      "conditioning": [
+        "1031:827:817",
+        0
+      ],
+      "latent": [
+        "1031:827:824",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:828": {
+    "inputs": {
+      "horizontal_angle": 0,
+      "vertical_angle": 0,
+      "zoom": 5,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "CameraAngle",
+    "_meta": {
+      "title": "Compose Camera Angle Prompt",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:829": {
+    "inputs": {
+      "string_a": [
+        "1946",
+        0
+      ],
+      "string_b": [
+        "1031:828",
+        1
+      ],
+      "delimiter": ". "
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:847": {
+    "inputs": {
+      "filename_prefix": "outfit",
+      "images": [
+        "1031:848:834",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:848:830": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:831": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1031:848:843",
+        0
+      ],
+      "height": [
+        "1031:848:843",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:832": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1031:848:836",
+        0
+      ],
+      "positive": [
+        "1031:848:846",
+        0
+      ],
+      "negative": [
+        "1031:848:844",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:833": {
+    "inputs": {
+      "noise": [
+        "1031:848:835",
+        0
+      ],
+      "guider": [
+        "1031:848:832",
+        0
+      ],
+      "sampler": [
+        "1031:848:830",
+        0
+      ],
+      "sigmas": [
+        "1031:848:831",
+        0
+      ],
+      "latent_image": [
+        "1031:848:841",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:834": {
+    "inputs": {
+      "samples": [
+        "1031:848:833",
+        0
+      ],
+      "vae": [
+        "1031:848:840",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:835": {
+    "inputs": {
+      "noise_seed": 529668072759383
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:836": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:837": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:838": {
+    "inputs": {
+      "text": [
+        "1031:850",
+        0
+      ],
+      "clip": [
+        "1031:848:837",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:839": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1031:848:837",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:840": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:841": {
+    "inputs": {
+      "width": [
+        "1031:848:843",
+        0
+      ],
+      "height": [
+        "1031:848:843",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:842": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 0.5,
+      "resolution_steps": 1,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:843": {
+    "inputs": {
+      "image": [
+        "1031:848:842",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:844": {
+    "inputs": {
+      "conditioning": [
+        "1031:848:839",
+        0
+      ],
+      "latent": [
+        "1031:848:845",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:845": {
+    "inputs": {
+      "pixels": [
+        "1031:848:842",
+        0
+      ],
+      "vae": [
+        "1031:848:840",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:848:846": {
+    "inputs": {
+      "conditioning": [
+        "1031:848:838",
+        0
+      ],
+      "latent": [
+        "1031:848:845",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1031:849": {
+    "inputs": {
+      "horizontal_angle": 0,
+      "vertical_angle": 0,
+      "zoom": 5,
+      "image": [
+        "1046",
+        0
+      ]
+    },
+    "class_type": "CameraAngle",
+    "_meta": {
+      "title": "Compose Camera Angle Prompt",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1031:850": {
+    "inputs": {
+      "string_a": [
+        "1947",
+        0
+      ],
+      "string_b": [
+        "1031:849",
+        1
+      ],
+      "delimiter": ". "
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1968:1950": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1951": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1968:1962",
+        0
+      ],
+      "height": [
+        "1968:1962",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1952": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1968:1954",
+        0
+      ],
+      "positive": [
+        "1968:1961:1967",
+        0
+      ],
+      "negative": [
+        "1968:1961:1965",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1953": {
+    "inputs": {
+      "samples": [
+        "1968:1963",
+        0
+      ],
+      "vae": [
+        "1968:1958",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1954": {
+    "inputs": {
+      "unet_name": "flux-2-klein-base-4b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1955": {
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1956": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1968:1955",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1957": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1968:1955",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1958": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1959": {
+    "inputs": {
+      "width": [
+        "1968:1962",
+        0
+      ],
+      "height": [
+        "1968:1962",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1960": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "megapixels": 1,
+      "resolution_steps": 1,
+      "image": [
+        "1033",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1961:1965": {
+    "inputs": {
+      "conditioning": [
+        "1968:1957",
+        0
+      ],
+      "latent": [
+        "1968:1961:1966",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1961:1966": {
+    "inputs": {
+      "pixels": [
+        "1968:1960",
+        0
+      ],
+      "vae": [
+        "1968:1958",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1961:1967": {
+    "inputs": {
+      "conditioning": [
+        "1968:1956",
+        0
+      ],
+      "latent": [
+        "1968:1961:1966",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1962": {
+    "inputs": {
+      "image": [
+        "1968:1960",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1963": {
+    "inputs": {
+      "noise": [
+        "1968:1964",
+        0
+      ],
+      "guider": [
+        "1968:1952",
+        0
+      ],
+      "sampler": [
+        "1968:1950",
+        0
+      ],
+      "sigmas": [
+        "1968:1951",
+        0
+      ],
+      "latent_image": [
+        "1968:1959",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1968:1964": {
+    "inputs": {
+      "noise_seed": 8
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:61": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:62": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1948:81",
+        0
+      ],
+      "height": [
+        "1948:81",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:63": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1948:70",
+        0
+      ],
+      "positive": [
+        "1948:79:77",
+        0
+      ],
+      "negative": [
+        "1948:79:76",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:65": {
+    "inputs": {
+      "samples": [
+        "1948:64",
+        0
+      ],
+      "vae": [
+        "1948:72",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:70": {
+    "inputs": {
+      "unet_name": "flux-2-klein-base-4b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:71": {
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:74": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1948:71",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:67": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1948:71",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:72": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:66": {
+    "inputs": {
+      "width": [
+        "1948:81",
+        0
+      ],
+      "height": [
+        "1948:81",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:80": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "megapixels": 1,
+      "resolution_steps": 1,
+      "image": [
+        "1034",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:79:76": {
+    "inputs": {
+      "conditioning": [
+        "1948:67",
+        0
+      ],
+      "latent": [
+        "1948:79:78",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:79:78": {
+    "inputs": {
+      "pixels": [
+        "1948:80",
+        0
+      ],
+      "vae": [
+        "1948:72",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:79:77": {
+    "inputs": {
+      "conditioning": [
+        "1948:74",
+        0
+      ],
+      "latent": [
+        "1948:79:78",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:81": {
+    "inputs": {
+      "image": [
+        "1948:80",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:64": {
+    "inputs": {
+      "noise": [
+        "1948:73",
+        0
+      ],
+      "guider": [
+        "1948:63",
+        0
+      ],
+      "sampler": [
+        "1948:61",
+        0
+      ],
+      "sigmas": [
+        "1948:62",
+        0
+      ],
+      "latent_image": [
+        "1948:66",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1948:73": {
+    "inputs": {
+      "noise_seed": 8
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  }
+}

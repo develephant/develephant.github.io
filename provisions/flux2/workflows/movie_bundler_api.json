@@ -1,0 +1,283 @@
+{
+  "2": {
+    "inputs": {
+      "filename_prefix": "video/oldskool",
+      "format": "mp4",
+      "format.codec": "h264",
+      "format.codec.encoding": "auto",
+      "codec": "auto",
+      "video": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "3": {
+    "inputs": {
+      "codec": "auto",
+      "videos.video0": [
+        "49:40",
+        0
+      ],
+      "videos.video1": [
+        "78",
+        0
+      ]
+    },
+    "class_type": "ConcatenateVideo",
+    "_meta": {
+      "title": "Concatenate Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "52": {
+    "inputs": {
+      "file": "ComfyUI_00022_.mp4",
+      "video-preview": ""
+    },
+    "class_type": "LoadVideo",
+    "_meta": {
+      "title": "Load Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "53": {
+    "inputs": {
+      "file": "ComfyUI_00023_.mp4",
+      "video-preview": ""
+    },
+    "class_type": "LoadVideo",
+    "_meta": {
+      "title": "Load Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "78": {
+    "inputs": {
+      "file": "ComfyUI_00025_.mp4",
+      "video-preview": ""
+    },
+    "class_type": "LoadVideo",
+    "_meta": {
+      "title": "Load Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "49:36": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:37": {
+    "inputs": {
+      "duration": 60,
+      "sample_rate": 44100,
+      "channels": 2
+    },
+    "class_type": "EmptyAudio",
+    "_meta": {
+      "title": "Empty Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:38": {
+    "inputs": {
+      "switch": [
+        "49:36",
+        0
+      ],
+      "on_false": [
+        "49:41",
+        0
+      ],
+      "on_true": [
+        "49:37",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:39": {
+    "inputs": {
+      "target_width": [
+        "49:45",
+        0
+      ],
+      "target_height": [
+        "49:45",
+        1
+      ],
+      "padding_color": "black",
+      "interpolation": "lanczos",
+      "image": [
+        "49:42",
+        0
+      ]
+    },
+    "class_type": "ResizeAndPadImage",
+    "_meta": {
+      "title": "Resize And Pad Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:40": {
+    "inputs": {
+      "fps": [
+        "49:44",
+        2
+      ],
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "codec": "none",
+      "images": [
+        "49:47",
+        0
+      ],
+      "audio": [
+        "49:38",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:41": {
+    "inputs": {
+      "merge_method": "add",
+      "audio1": [
+        "49:42",
+        1
+      ],
+      "audio2": [
+        "49:44",
+        1
+      ]
+    },
+    "class_type": "AudioMerge",
+    "_meta": {
+      "title": "Merge Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:42": {
+    "inputs": {
+      "video": [
+        "53",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents",
+    "_meta": {
+      "title": "Get Video Components",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:43": {
+    "inputs": {
+      "switch": [
+        "49:46",
+        0
+      ],
+      "on_false": [
+        "49:42",
+        0
+      ],
+      "on_true": [
+        "49:39",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:44": {
+    "inputs": {
+      "video": [
+        "52",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents",
+    "_meta": {
+      "title": "Get Video Components",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:45": {
+    "inputs": {
+      "image": [
+        "49:44",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:46": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  },
+  "49:47": {
+    "inputs": {
+      "images.image0": [
+        "49:44",
+        0
+      ],
+      "images.image1": [
+        "49:43",
+        0
+      ]
+    },
+    "class_type": "BatchImagesNode",
+    "_meta": {
+      "title": "Batch Images",
+      "cnr_id": "comfy-core",
+      "ver": "0.21.1"
+    }
+  }
+}

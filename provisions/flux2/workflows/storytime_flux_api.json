@@ -16,18 +16,7 @@
   },
   "76": {
     "inputs": {
-      "image": "rider_00086_.png"
-    },
-    "class_type": "LoadImage",
-    "_meta": {
-      "title": "Load Image",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
-    }
-  },
-  "81": {
-    "inputs": {
-      "image": "Flux2-Klein_00006_.png"
+      "image": "ComfyUI_temp_mpahv_00009_.png"
     },
     "class_type": "LoadImage",
     "_meta": {
@@ -96,17 +85,6 @@
       "ver": "0.43.0"
     }
   },
-  "249": {
-    "inputs": {
-      "image": "Flux2-Klein_00009_.png"
-    },
-    "class_type": "LoadImage",
-    "_meta": {
-      "title": "Load Image",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
-    }
-  },
   "250": {
     "inputs": {
       "filename_prefix": "ComfyUI",
@@ -152,17 +130,6 @@
       "ver": "0.43.0"
     }
   },
-  "319": {
-    "inputs": {
-      "image": "Flux2-Klein_00010_.png"
-    },
-    "class_type": "LoadImage",
-    "_meta": {
-      "title": "Load Image",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
-    }
-  },
   "320": {
     "inputs": {
       "filename_prefix": "ComfyUI",
@@ -191,17 +158,6 @@
       "title": "Save Image",
       "cnr_id": "comfy-core",
       "ver": "0.43.0"
-    }
-  },
-  "363": {
-    "inputs": {
-      "image": "Flux2-Klein_00011_.png"
-    },
-    "class_type": "LoadImage",
-    "_meta": {
-      "title": "Load Image",
-      "cnr_id": "comfy-core",
-      "ver": "0.8.2"
     }
   },
   "75:61": {
@@ -318,7 +274,7 @@
   },
   "75:70": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -330,7 +286,7 @@
   },
   "75:71": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -373,7 +329,7 @@
   },
   "75:72": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -558,7 +514,7 @@
   },
   "92:106": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -570,7 +526,7 @@
   },
   "92:107": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -635,7 +591,7 @@
       "megapixels": 0.5,
       "resolution_steps": 1,
       "image": [
-        "81",
+        "76",
         0
       ]
     },
@@ -648,7 +604,7 @@
   },
   "92:111": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -953,7 +909,7 @@
   },
   "184:173": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -965,7 +921,7 @@
   },
   "184:174": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -1008,7 +964,7 @@
   },
   "184:177": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1235,7 +1191,7 @@
   },
   "225:214": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1247,7 +1203,7 @@
   },
   "225:215": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -1290,7 +1246,7 @@
   },
   "225:218": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1475,7 +1431,7 @@
   },
   "272:255": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1487,7 +1443,7 @@
   },
   "272:256": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1552,7 +1508,7 @@
       "megapixels": 0.5,
       "resolution_steps": 1,
       "image": [
-        "249",
+        "76",
         0
       ]
     },
@@ -1565,7 +1521,7 @@
   },
   "272:261": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -1828,7 +1784,7 @@
   },
   "362:345": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1840,7 +1796,7 @@
   },
   "362:346": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1905,7 +1861,7 @@
       "megapixels": 0.5,
       "resolution_steps": 1,
       "image": [
-        "363",
+        "76",
         0
       ]
     },
@@ -1918,7 +1874,7 @@
   },
   "362:351": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -2181,7 +2137,7 @@
   },
   "206:189": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2193,7 +2149,7 @@
   },
   "206:190": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -2271,7 +2227,7 @@
   },
   "206:195": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -2534,7 +2490,7 @@
   },
   "248:231": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2546,7 +2502,7 @@
   },
   "248:232": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -2611,7 +2567,7 @@
       "megapixels": 0.5,
       "resolution_steps": 1,
       "image": [
-        "249",
+        "76",
         0
       ]
     },
@@ -2624,7 +2580,7 @@
   },
   "248:237": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -2887,7 +2843,7 @@
   },
   "318:301": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2899,7 +2855,7 @@
   },
   "318:302": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -2964,7 +2920,7 @@
       "megapixels": 0.5,
       "resolution_steps": 1,
       "image": [
-        "319",
+        "76",
         0
       ]
     },
@@ -2977,7 +2933,7 @@
   },
   "318:307": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -3240,7 +3196,7 @@
   },
   "295:278": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -3252,7 +3208,7 @@
   },
   "295:279": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -3317,7 +3273,7 @@
       "megapixels": 0.5,
       "resolution_steps": 1,
       "image": [
-        "249",
+        "76",
         0
       ]
     },
@@ -3330,7 +3286,7 @@
   },
   "295:284": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },

@@ -1,0 +1,3019 @@
+{
+  "132": {
+    "inputs": {
+      "image": "7f5921bb_00001_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "193": {
+    "inputs": {
+      "upscale_model": [
+        "194",
+        0
+      ],
+      "image": [
+        "132",
+        0
+      ]
+    },
+    "class_type": "ImageUpscaleWithModel",
+    "_meta": {
+      "title": "Upscale Image (using Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "194": {
+    "inputs": {
+      "model_name": "RealESRGAN_x2plus.pth"
+    },
+    "class_type": "UpscaleModelLoader",
+    "_meta": {
+      "title": "Load Upscale Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "195": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "megapixels": 0.8,
+      "resolution_steps": 32,
+      "image": [
+        "193",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "253": {
+    "inputs": {
+      "images": [
+        "191:177",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "254": {
+    "inputs": {
+      "images": [
+        "131:65",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "255": {
+    "inputs": {
+      "images": [
+        "214:200",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "256": {
+    "inputs": {
+      "images": [
+        "233:219",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "257": {
+    "inputs": {
+      "images": [
+        "252:238",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "277": {
+    "inputs": {
+      "images": [
+        "276:262",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "354": {
+    "inputs": {
+      "images": [
+        "296:282",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "355": {
+    "inputs": {
+      "images": [
+        "353:339",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "356": {
+    "inputs": {
+      "images": [
+        "334:320",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "357": {
+    "inputs": {
+      "images": [
+        "315:301",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "191:173": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:174": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "191:186",
+        0
+      ],
+      "height": [
+        "191:186",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:175": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "191:179",
+        0
+      ],
+      "positive": [
+        "191:189",
+        0
+      ],
+      "negative": [
+        "191:187",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:176": {
+    "inputs": {
+      "noise": [
+        "191:178",
+        0
+      ],
+      "guider": [
+        "191:175",
+        0
+      ],
+      "sampler": [
+        "191:173",
+        0
+      ],
+      "sigmas": [
+        "191:174",
+        0
+      ],
+      "latent_image": [
+        "191:184",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:177": {
+    "inputs": {
+      "samples": [
+        "191:176",
+        0
+      ],
+      "vae": [
+        "191:183",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:178": {
+    "inputs": {
+      "noise_seed": 167052760992243
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:179": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:180": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:181": {
+    "inputs": {
+      "text": "the woman is laying on her be naked, in her large and comfortable bedroom",
+      "clip": [
+        "191:180",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:182": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "191:180",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:183": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:184": {
+    "inputs": {
+      "width": [
+        "191:186",
+        0
+      ],
+      "height": [
+        "191:186",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:185": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:186": {
+    "inputs": {
+      "image": [
+        "191:185",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:187": {
+    "inputs": {
+      "conditioning": [
+        "191:182",
+        0
+      ],
+      "latent": [
+        "191:188",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:188": {
+    "inputs": {
+      "pixels": [
+        "191:185",
+        0
+      ],
+      "vae": [
+        "191:183",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "191:189": {
+    "inputs": {
+      "conditioning": [
+        "191:181",
+        0
+      ],
+      "latent": [
+        "191:188",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:61": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:62": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "131:100",
+        0
+      ],
+      "height": [
+        "131:100",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:63": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "131:70",
+        0
+      ],
+      "positive": [
+        "131:124",
+        0
+      ],
+      "negative": [
+        "131:122",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:64": {
+    "inputs": {
+      "noise": [
+        "131:73",
+        0
+      ],
+      "guider": [
+        "131:63",
+        0
+      ],
+      "sampler": [
+        "131:61",
+        0
+      ],
+      "sigmas": [
+        "131:62",
+        0
+      ],
+      "latent_image": [
+        "131:66",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:65": {
+    "inputs": {
+      "samples": [
+        "131:64",
+        0
+      ],
+      "vae": [
+        "131:72",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:73": {
+    "inputs": {
+      "noise_seed": 460165019384648
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:70": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:71": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:74": {
+    "inputs": {
+      "text": "the woman is reading in her large and comfortable bedroom, she wears glasses and is topless.",
+      "clip": [
+        "131:71",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:67": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "131:71",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:72": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:66": {
+    "inputs": {
+      "width": [
+        "131:100",
+        0
+      ],
+      "height": [
+        "131:100",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:80": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:100": {
+    "inputs": {
+      "image": [
+        "131:80",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:122": {
+    "inputs": {
+      "conditioning": [
+        "131:67",
+        0
+      ],
+      "latent": [
+        "131:123",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:123": {
+    "inputs": {
+      "pixels": [
+        "131:80",
+        0
+      ],
+      "vae": [
+        "131:72",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "131:124": {
+    "inputs": {
+      "conditioning": [
+        "131:74",
+        0
+      ],
+      "latent": [
+        "131:123",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:196": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:197": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "214:209",
+        0
+      ],
+      "height": [
+        "214:209",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:198": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "214:202",
+        0
+      ],
+      "positive": [
+        "214:212",
+        0
+      ],
+      "negative": [
+        "214:210",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:199": {
+    "inputs": {
+      "noise": [
+        "214:201",
+        0
+      ],
+      "guider": [
+        "214:198",
+        0
+      ],
+      "sampler": [
+        "214:196",
+        0
+      ],
+      "sigmas": [
+        "214:197",
+        0
+      ],
+      "latent_image": [
+        "214:207",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:200": {
+    "inputs": {
+      "samples": [
+        "214:199",
+        0
+      ],
+      "vae": [
+        "214:206",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:201": {
+    "inputs": {
+      "noise_seed": 336214719721214
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:202": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:203": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:204": {
+    "inputs": {
+      "text": "the woman is sitting on the floor in her large and comfortable bedroom, she is topless.",
+      "clip": [
+        "214:203",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:205": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "214:203",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:206": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:207": {
+    "inputs": {
+      "width": [
+        "214:209",
+        0
+      ],
+      "height": [
+        "214:209",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:208": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:209": {
+    "inputs": {
+      "image": [
+        "214:208",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:210": {
+    "inputs": {
+      "conditioning": [
+        "214:205",
+        0
+      ],
+      "latent": [
+        "214:211",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:211": {
+    "inputs": {
+      "pixels": [
+        "214:208",
+        0
+      ],
+      "vae": [
+        "214:206",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "214:212": {
+    "inputs": {
+      "conditioning": [
+        "214:204",
+        0
+      ],
+      "latent": [
+        "214:211",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:215": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:216": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "233:228",
+        0
+      ],
+      "height": [
+        "233:228",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:217": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "233:221",
+        0
+      ],
+      "positive": [
+        "233:231",
+        0
+      ],
+      "negative": [
+        "233:229",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:218": {
+    "inputs": {
+      "noise": [
+        "233:220",
+        0
+      ],
+      "guider": [
+        "233:217",
+        0
+      ],
+      "sampler": [
+        "233:215",
+        0
+      ],
+      "sigmas": [
+        "233:216",
+        0
+      ],
+      "latent_image": [
+        "233:226",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:219": {
+    "inputs": {
+      "samples": [
+        "233:218",
+        0
+      ],
+      "vae": [
+        "233:225",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:220": {
+    "inputs": {
+      "noise_seed": 238898675417399
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:221": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:222": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:223": {
+    "inputs": {
+      "text": "the woman is kneeling on the bed in her large and comfortable bedroom, she is topless and smiling.",
+      "clip": [
+        "233:222",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:224": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "233:222",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:225": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:226": {
+    "inputs": {
+      "width": [
+        "233:228",
+        0
+      ],
+      "height": [
+        "233:228",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:227": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:228": {
+    "inputs": {
+      "image": [
+        "233:227",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:229": {
+    "inputs": {
+      "conditioning": [
+        "233:224",
+        0
+      ],
+      "latent": [
+        "233:230",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:230": {
+    "inputs": {
+      "pixels": [
+        "233:227",
+        0
+      ],
+      "vae": [
+        "233:225",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "233:231": {
+    "inputs": {
+      "conditioning": [
+        "233:223",
+        0
+      ],
+      "latent": [
+        "233:230",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:234": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:235": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "252:247",
+        0
+      ],
+      "height": [
+        "252:247",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:236": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "252:240",
+        0
+      ],
+      "positive": [
+        "252:250",
+        0
+      ],
+      "negative": [
+        "252:248",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:237": {
+    "inputs": {
+      "noise": [
+        "252:239",
+        0
+      ],
+      "guider": [
+        "252:236",
+        0
+      ],
+      "sampler": [
+        "252:234",
+        0
+      ],
+      "sigmas": [
+        "252:235",
+        0
+      ],
+      "latent_image": [
+        "252:245",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:238": {
+    "inputs": {
+      "samples": [
+        "252:237",
+        0
+      ],
+      "vae": [
+        "252:244",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:239": {
+    "inputs": {
+      "noise_seed": 879161378200011
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:240": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:241": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:242": {
+    "inputs": {
+      "text": "the woman is enjoying a relaxing moment on the bed; she has her hands on her breasts and her eyes closed in her large and comfortable bedroom, she is topless and moaning.",
+      "clip": [
+        "252:241",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:243": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "252:241",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:244": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:245": {
+    "inputs": {
+      "width": [
+        "252:247",
+        0
+      ],
+      "height": [
+        "252:247",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:246": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:247": {
+    "inputs": {
+      "image": [
+        "252:246",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:248": {
+    "inputs": {
+      "conditioning": [
+        "252:243",
+        0
+      ],
+      "latent": [
+        "252:249",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:249": {
+    "inputs": {
+      "pixels": [
+        "252:246",
+        0
+      ],
+      "vae": [
+        "252:244",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "252:250": {
+    "inputs": {
+      "conditioning": [
+        "252:242",
+        0
+      ],
+      "latent": [
+        "252:249",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:258": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:259": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "276:271",
+        0
+      ],
+      "height": [
+        "276:271",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:260": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "276:264",
+        0
+      ],
+      "positive": [
+        "276:274",
+        0
+      ],
+      "negative": [
+        "276:272",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:261": {
+    "inputs": {
+      "noise": [
+        "276:263",
+        0
+      ],
+      "guider": [
+        "276:260",
+        0
+      ],
+      "sampler": [
+        "276:258",
+        0
+      ],
+      "sigmas": [
+        "276:259",
+        0
+      ],
+      "latent_image": [
+        "276:269",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:262": {
+    "inputs": {
+      "samples": [
+        "276:261",
+        0
+      ],
+      "vae": [
+        "276:268",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:263": {
+    "inputs": {
+      "noise_seed": 315055893476737
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:264": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:265": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:266": {
+    "inputs": {
+      "text": "the woman is laying on her stomach with her ass out in the broad day light.",
+      "clip": [
+        "276:265",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:267": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "276:265",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:268": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:269": {
+    "inputs": {
+      "width": [
+        "276:271",
+        0
+      ],
+      "height": [
+        "276:271",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:270": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:271": {
+    "inputs": {
+      "image": [
+        "276:270",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:272": {
+    "inputs": {
+      "conditioning": [
+        "276:267",
+        0
+      ],
+      "latent": [
+        "276:273",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:273": {
+    "inputs": {
+      "pixels": [
+        "276:270",
+        0
+      ],
+      "vae": [
+        "276:268",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "276:274": {
+    "inputs": {
+      "conditioning": [
+        "276:266",
+        0
+      ],
+      "latent": [
+        "276:273",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:278": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:279": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "296:291",
+        0
+      ],
+      "height": [
+        "296:291",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:280": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "296:284",
+        0
+      ],
+      "positive": [
+        "296:294",
+        0
+      ],
+      "negative": [
+        "296:292",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:281": {
+    "inputs": {
+      "noise": [
+        "296:283",
+        0
+      ],
+      "guider": [
+        "296:280",
+        0
+      ],
+      "sampler": [
+        "296:278",
+        0
+      ],
+      "sigmas": [
+        "296:279",
+        0
+      ],
+      "latent_image": [
+        "296:289",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:282": {
+    "inputs": {
+      "samples": [
+        "296:281",
+        0
+      ],
+      "vae": [
+        "296:288",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:283": {
+    "inputs": {
+      "noise_seed": 409164960818682
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:284": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:285": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:286": {
+    "inputs": {
+      "text": "the woman is trying on a sexy black lace bra.",
+      "clip": [
+        "296:285",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:287": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "296:285",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:288": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:289": {
+    "inputs": {
+      "width": [
+        "296:291",
+        0
+      ],
+      "height": [
+        "296:291",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:290": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:291": {
+    "inputs": {
+      "image": [
+        "296:290",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:292": {
+    "inputs": {
+      "conditioning": [
+        "296:287",
+        0
+      ],
+      "latent": [
+        "296:293",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:293": {
+    "inputs": {
+      "pixels": [
+        "296:290",
+        0
+      ],
+      "vae": [
+        "296:288",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "296:294": {
+    "inputs": {
+      "conditioning": [
+        "296:286",
+        0
+      ],
+      "latent": [
+        "296:293",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:297": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:298": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "315:310",
+        0
+      ],
+      "height": [
+        "315:310",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:299": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "315:303",
+        0
+      ],
+      "positive": [
+        "315:313",
+        0
+      ],
+      "negative": [
+        "315:311",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:300": {
+    "inputs": {
+      "noise": [
+        "315:302",
+        0
+      ],
+      "guider": [
+        "315:299",
+        0
+      ],
+      "sampler": [
+        "315:297",
+        0
+      ],
+      "sigmas": [
+        "315:298",
+        0
+      ],
+      "latent_image": [
+        "315:308",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:301": {
+    "inputs": {
+      "samples": [
+        "315:300",
+        0
+      ],
+      "vae": [
+        "315:307",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:302": {
+    "inputs": {
+      "noise_seed": 746382188554557
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:303": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:304": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:305": {
+    "inputs": {
+      "text": "the woman is standing by the bedroom window, fully nude.",
+      "clip": [
+        "315:304",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:306": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "315:304",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:307": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:308": {
+    "inputs": {
+      "width": [
+        "315:310",
+        0
+      ],
+      "height": [
+        "315:310",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:309": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:310": {
+    "inputs": {
+      "image": [
+        "315:309",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:311": {
+    "inputs": {
+      "conditioning": [
+        "315:306",
+        0
+      ],
+      "latent": [
+        "315:312",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:312": {
+    "inputs": {
+      "pixels": [
+        "315:309",
+        0
+      ],
+      "vae": [
+        "315:307",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "315:313": {
+    "inputs": {
+      "conditioning": [
+        "315:305",
+        0
+      ],
+      "latent": [
+        "315:312",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:316": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:317": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "334:329",
+        0
+      ],
+      "height": [
+        "334:329",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:318": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "334:322",
+        0
+      ],
+      "positive": [
+        "334:332",
+        0
+      ],
+      "negative": [
+        "334:330",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:319": {
+    "inputs": {
+      "noise": [
+        "334:321",
+        0
+      ],
+      "guider": [
+        "334:318",
+        0
+      ],
+      "sampler": [
+        "334:316",
+        0
+      ],
+      "sigmas": [
+        "334:317",
+        0
+      ],
+      "latent_image": [
+        "334:327",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:320": {
+    "inputs": {
+      "samples": [
+        "334:319",
+        0
+      ],
+      "vae": [
+        "334:326",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:321": {
+    "inputs": {
+      "noise_seed": 930349831646062
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:322": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:323": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:324": {
+    "inputs": {
+      "text": "the woman is trying on a pencil skirt and loose blouse.",
+      "clip": [
+        "334:323",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:325": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "334:323",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:326": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:327": {
+    "inputs": {
+      "width": [
+        "334:329",
+        0
+      ],
+      "height": [
+        "334:329",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:328": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:329": {
+    "inputs": {
+      "image": [
+        "334:328",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:330": {
+    "inputs": {
+      "conditioning": [
+        "334:325",
+        0
+      ],
+      "latent": [
+        "334:331",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:331": {
+    "inputs": {
+      "pixels": [
+        "334:328",
+        0
+      ],
+      "vae": [
+        "334:326",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "334:332": {
+    "inputs": {
+      "conditioning": [
+        "334:324",
+        0
+      ],
+      "latent": [
+        "334:331",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:335": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:336": {
+    "inputs": {
+      "steps": 35,
+      "width": [
+        "353:348",
+        0
+      ],
+      "height": [
+        "353:348",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:337": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "353:341",
+        0
+      ],
+      "positive": [
+        "353:351",
+        0
+      ],
+      "negative": [
+        "353:349",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:338": {
+    "inputs": {
+      "noise": [
+        "353:340",
+        0
+      ],
+      "guider": [
+        "353:337",
+        0
+      ],
+      "sampler": [
+        "353:335",
+        0
+      ],
+      "sigmas": [
+        "353:336",
+        0
+      ],
+      "latent_image": [
+        "353:346",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:339": {
+    "inputs": {
+      "samples": [
+        "353:338",
+        0
+      ],
+      "vae": [
+        "353:345",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:340": {
+    "inputs": {
+      "noise_seed": 927046519942095
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:341": {
+    "inputs": {
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:342": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:343": {
+    "inputs": {
+      "text": "the woman is standing in front of the camera holding her breasts. she has a shy smile on and a sexually charged looked about her.",
+      "clip": [
+        "353:342",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:344": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "353:342",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:345": {
+    "inputs": {
+      "vae_name": "full_encoder_small_decoder.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:346": {
+    "inputs": {
+      "width": [
+        "353:348",
+        0
+      ],
+      "height": [
+        "353:348",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:347": {
+    "inputs": {
+      "upscale_method": "bilinear",
+      "megapixels": 0.6000000000000003,
+      "resolution_steps": 1,
+      "image": [
+        "195",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "Scale Image to Total Pixels",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:348": {
+    "inputs": {
+      "image": [
+        "353:347",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Get Image Size",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:349": {
+    "inputs": {
+      "conditioning": [
+        "353:344",
+        0
+      ],
+      "latent": [
+        "353:350",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:350": {
+    "inputs": {
+      "pixels": [
+        "353:347",
+        0
+      ],
+      "vae": [
+        "353:345",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "353:351": {
+    "inputs": {
+      "conditioning": [
+        "353:343",
+        0
+      ],
+      "latent": [
+        "353:350",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  }
+}

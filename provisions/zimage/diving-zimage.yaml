@@ -1,0 +1,49 @@
+version: 1
+auth:
+  huggingface:
+    token_env: HF_TOKEN
+git_repos:
+  - url: https://github.com/HellerCommaA/ComfyUI-ZImageLatent.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI-ZImageLatent
+  - url: https://github.com/Chaoses-Ib/ComfyUI_Ib_CustomNodes.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI_Ib_CustomNodes 
+downloads:
+  # Diffusion model
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
+  # Text encoder
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+  # VAE
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_half_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_half_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_clear_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_clear_vae.safetensors
+  # Upscaler
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/upscale_models/RealESRGAN_x2plus.pth
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/upscale_models/RealESRGAN_x2plus.pth
+  # Background removal
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/background_removal/birefnet.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/background_removal/birefnet.safetensors
+  # Loras
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/loras/Stylized_3D_ZIT.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/Stylized_3D_ZIT.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/loras/lora_char_joy.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_char_joy.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/loras/lora_char_tasha.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_char_tasha.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/loras/lora_fairy_julia.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/lora_fairy_julia.safetensors
+  # Eve
+  - url: https://huggingface.co/develephant/Eve-Nodes
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Nodes
+  - url: https://huggingface.co/develephant/Eve-Click
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Click
+  # Workflow
+  - url: https://develephant.com/provisions/zimage/workflows/diving_zimage_basic_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/diving_zimage_basic_job.json
+  - url: https://develephant.com/provisions/zimage/workflows/twinsheet_generator_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/twinsheet_generator_job.json
+    

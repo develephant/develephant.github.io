@@ -183,7 +183,7 @@
   },
   "1046": {
     "inputs": {
-      "image": "rider_00074_.png"
+      "image": "ComfyUI_temp_mpahv_00043_.png"
     },
     "class_type": "LoadImage",
     "_meta": {
@@ -465,7 +465,7 @@
     "inputs": {
       "cfg": 5,
       "model": [
-        "1031:409:1051",
+        "1031:409:398",
         0
       ],
       "positive": [
@@ -534,7 +534,7 @@
   },
   "1031:409:397": {
     "inputs": {
-      "noise_seed": 45161953673255
+      "noise_seed": 126849185414272
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -545,7 +545,7 @@
   },
   "1031:409:398": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -557,7 +557,7 @@
   },
   "1031:409:399": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -575,8 +575,8 @@
         0
       ],
       "clip": [
-        "1031:409:1051",
-        1
+        "1031:409:399",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -590,8 +590,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1031:409:1051",
-        1
+        "1031:409:399",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -603,7 +603,7 @@
   },
   "1031:409:402": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -716,27 +716,6 @@
       "ver": "0.8.2"
     }
   },
-  "1031:409:1051": {
-    "inputs": {
-      "lora_name": "Flux2-Klein-9B-consistency-V2.safetensors",
-      "strength_model": 1,
-      "strength_clip": 1,
-      "model": [
-        "1031:409:398",
-        0
-      ],
-      "clip": [
-        "1031:409:399",
-        0
-      ]
-    },
-    "class_type": "LoraLoader",
-    "_meta": {
-      "title": "Load LoRA (Model and CLIP)",
-      "cnr_id": "comfy-core",
-      "ver": "0.43.0"
-    }
-  },
   "1031:388:371": {
     "inputs": {
       "sampler_name": "euler"
@@ -771,7 +750,7 @@
     "inputs": {
       "cfg": 5,
       "model": [
-        "1031:388:1050",
+        "1031:388:377",
         0
       ],
       "positive": [
@@ -840,7 +819,7 @@
   },
   "1031:388:376": {
     "inputs": {
-      "noise_seed": 45161953673255
+      "noise_seed": 126849185414272
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -851,7 +830,7 @@
   },
   "1031:388:377": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -863,7 +842,7 @@
   },
   "1031:388:378": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -881,8 +860,8 @@
         0
       ],
       "clip": [
-        "1031:388:1050",
-        1
+        "1031:388:378",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -896,8 +875,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1031:388:1050",
-        1
+        "1031:388:378",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -909,7 +888,7 @@
   },
   "1031:388:381": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1020,27 +999,6 @@
       "title": "Set Reference Latent",
       "cnr_id": "comfy-core",
       "ver": "0.8.2"
-    }
-  },
-  "1031:388:1050": {
-    "inputs": {
-      "lora_name": "Flux2-Klein-9B-consistency-V2.safetensors",
-      "strength_model": 1,
-      "strength_clip": 1,
-      "model": [
-        "1031:388:377",
-        0
-      ],
-      "clip": [
-        "1031:388:378",
-        0
-      ]
-    },
-    "class_type": "LoraLoader",
-    "_meta": {
-      "title": "Load LoRA (Model and CLIP)",
-      "cnr_id": "comfy-core",
-      "ver": "0.43.0"
     }
   },
   "1031:389": {
@@ -1193,7 +1151,7 @@
   },
   "1031:369:355": {
     "inputs": {
-      "noise_seed": 45161953673255
+      "noise_seed": 126849185414272
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -1204,7 +1162,7 @@
   },
   "1031:369:356": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1216,7 +1174,7 @@
   },
   "1031:369:357": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -1234,8 +1192,8 @@
         0
       ],
       "clip": [
-        "1031:369:1049",
-        1
+        "1031:369:357",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -1249,8 +1207,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1031:369:1049",
-        1
+        "1031:369:357",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -1262,7 +1220,7 @@
   },
   "1031:369:360": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1373,27 +1331,6 @@
       "title": "Set Reference Latent",
       "cnr_id": "comfy-core",
       "ver": "0.8.2"
-    }
-  },
-  "1031:369:1049": {
-    "inputs": {
-      "lora_name": "Flux2-Klein-9B-consistency-V2.safetensors",
-      "strength_model": 1,
-      "strength_clip": 1,
-      "model": [
-        "1031:369:356",
-        0
-      ],
-      "clip": [
-        "1031:369:357",
-        0
-      ]
-    },
-    "class_type": "LoraLoader",
-    "_meta": {
-      "title": "Load LoRA (Model and CLIP)",
-      "cnr_id": "comfy-core",
-      "ver": "0.43.0"
     }
   },
   "1031:370": {
@@ -1527,7 +1464,7 @@
     "inputs": {
       "cfg": 5,
       "model": [
-        "1031:827:1052",
+        "1031:827:815",
         0
       ],
       "positive": [
@@ -1596,7 +1533,7 @@
   },
   "1031:827:814": {
     "inputs": {
-      "noise_seed": 45161953673255
+      "noise_seed": 126849185414272
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -1607,7 +1544,7 @@
   },
   "1031:827:815": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1619,7 +1556,7 @@
   },
   "1031:827:816": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -1637,8 +1574,8 @@
         0
       ],
       "clip": [
-        "1031:827:1052",
-        1
+        "1031:827:816",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -1652,8 +1589,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1031:827:1052",
-        1
+        "1031:827:816",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -1665,7 +1602,7 @@
   },
   "1031:827:819": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -1778,27 +1715,6 @@
       "ver": "0.8.2"
     }
   },
-  "1031:827:1052": {
-    "inputs": {
-      "lora_name": "Flux2-Klein-9B-consistency-V2.safetensors",
-      "strength_model": 1,
-      "strength_clip": 1,
-      "model": [
-        "1031:827:815",
-        0
-      ],
-      "clip": [
-        "1031:827:816",
-        0
-      ]
-    },
-    "class_type": "LoraLoader",
-    "_meta": {
-      "title": "Load LoRA (Model and CLIP)",
-      "cnr_id": "comfy-core",
-      "ver": "0.43.0"
-    }
-  },
   "1031:828": {
     "inputs": {
       "horizontal_angle": 0,
@@ -1881,7 +1797,7 @@
     "inputs": {
       "cfg": 5,
       "model": [
-        "1031:848:1053",
+        "1031:848:836",
         0
       ],
       "positive": [
@@ -1950,7 +1866,7 @@
   },
   "1031:848:835": {
     "inputs": {
-      "noise_seed": 45161953673255
+      "noise_seed": 126849185414272
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -1961,7 +1877,7 @@
   },
   "1031:848:836": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -1973,7 +1889,7 @@
   },
   "1031:848:837": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -1991,8 +1907,8 @@
         0
       ],
       "clip": [
-        "1031:848:1053",
-        1
+        "1031:848:837",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -2006,8 +1922,8 @@
     "inputs": {
       "text": "",
       "clip": [
-        "1031:848:1053",
-        1
+        "1031:848:837",
+        0
       ]
     },
     "class_type": "CLIPTextEncode",
@@ -2019,7 +1935,7 @@
   },
   "1031:848:840": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -2130,27 +2046,6 @@
       "title": "Set Reference Latent",
       "cnr_id": "comfy-core",
       "ver": "0.8.2"
-    }
-  },
-  "1031:848:1053": {
-    "inputs": {
-      "lora_name": "Flux2-Klein-9B-consistency-V2.safetensors",
-      "strength_model": 1,
-      "strength_clip": 1,
-      "model": [
-        "1031:848:836",
-        0
-      ],
-      "clip": [
-        "1031:848:837",
-        0
-      ]
-    },
-    "class_type": "LoraLoader",
-    "_meta": {
-      "title": "Load LoRA (Model and CLIP)",
-      "cnr_id": "comfy-core",
-      "ver": "0.43.0"
     }
   },
   "1031:849": {
@@ -2304,7 +2199,7 @@
   },
   "1041:854:891": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -2315,7 +2210,7 @@
   },
   "1041:854:892": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2327,7 +2222,7 @@
   },
   "1041:854:893": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -2373,7 +2268,7 @@
   },
   "1041:854:896": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -2622,7 +2517,7 @@
   },
   "1041:857:908": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -2633,7 +2528,7 @@
   },
   "1041:857:909": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2645,7 +2540,7 @@
   },
   "1041:857:910": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -2691,7 +2586,7 @@
   },
   "1041:857:913": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -2969,7 +2864,7 @@
   },
   "1041:862:925": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -2980,7 +2875,7 @@
   },
   "1041:862:926": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -2992,7 +2887,7 @@
   },
   "1041:862:927": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -3038,7 +2933,7 @@
   },
   "1041:862:930": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -3254,7 +3149,7 @@
   },
   "1041:863:942": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -3265,7 +3160,7 @@
   },
   "1041:863:943": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -3277,7 +3172,7 @@
   },
   "1041:863:944": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -3323,7 +3218,7 @@
   },
   "1041:863:947": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -3604,7 +3499,7 @@
   },
   "1041:868:959": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -3615,7 +3510,7 @@
   },
   "1041:868:960": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -3627,7 +3522,7 @@
   },
   "1041:868:961": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -3673,7 +3568,7 @@
   },
   "1041:868:964": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -3889,7 +3784,7 @@
   },
   "1041:869:976": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -3900,7 +3795,7 @@
   },
   "1041:869:977": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -3912,7 +3807,7 @@
   },
   "1041:869:978": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -3958,7 +3853,7 @@
   },
   "1041:869:981": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -4136,8 +4031,8 @@
   "1041:874": {
     "inputs": {
       "horizontal_angle": 0,
-      "vertical_angle": -20,
-      "zoom": 5,
+      "vertical_angle": 20,
+      "zoom": 3.4,
       "image": [
         "1034",
         0
@@ -4321,7 +4216,7 @@
   },
   "1041:879:993": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -4332,7 +4227,7 @@
   },
   "1041:879:994": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -4344,7 +4239,7 @@
   },
   "1041:879:995": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -4390,7 +4285,7 @@
   },
   "1041:879:998": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -4606,7 +4501,7 @@
   },
   "1041:880:1010": {
     "inputs": {
-      "noise_seed": 315667750609967
+      "noise_seed": 109394562331069
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -4617,7 +4512,7 @@
   },
   "1041:880:1011": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -4629,7 +4524,7 @@
   },
   "1041:880:1012": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -4675,7 +4570,7 @@
   },
   "1041:880:1015": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -4968,7 +4863,7 @@
   },
   "1224:1055:1092": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -4979,7 +4874,7 @@
   },
   "1224:1055:1093": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -4991,7 +4886,7 @@
   },
   "1224:1055:1094": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -5037,7 +4932,7 @@
   },
   "1224:1055:1097": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -5286,7 +5181,7 @@
   },
   "1224:1058:1109": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -5297,7 +5192,7 @@
   },
   "1224:1058:1110": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -5309,7 +5204,7 @@
   },
   "1224:1058:1111": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -5355,7 +5250,7 @@
   },
   "1224:1058:1114": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -5633,7 +5528,7 @@
   },
   "1224:1063:1126": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -5644,7 +5539,7 @@
   },
   "1224:1063:1127": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -5656,7 +5551,7 @@
   },
   "1224:1063:1128": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -5702,7 +5597,7 @@
   },
   "1224:1063:1131": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -5918,7 +5813,7 @@
   },
   "1224:1064:1143": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -5929,7 +5824,7 @@
   },
   "1224:1064:1144": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -5941,7 +5836,7 @@
   },
   "1224:1064:1145": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -5987,7 +5882,7 @@
   },
   "1224:1064:1148": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -6268,7 +6163,7 @@
   },
   "1224:1069:1160": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -6279,7 +6174,7 @@
   },
   "1224:1069:1161": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -6291,7 +6186,7 @@
   },
   "1224:1069:1162": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -6337,7 +6232,7 @@
   },
   "1224:1069:1165": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -6553,7 +6448,7 @@
   },
   "1224:1070:1177": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -6564,7 +6459,7 @@
   },
   "1224:1070:1178": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -6576,7 +6471,7 @@
   },
   "1224:1070:1179": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -6622,7 +6517,7 @@
   },
   "1224:1070:1182": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -6985,7 +6880,7 @@
   },
   "1224:1080:1194": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -6996,7 +6891,7 @@
   },
   "1224:1080:1195": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -7008,7 +6903,7 @@
   },
   "1224:1080:1196": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -7054,7 +6949,7 @@
   },
   "1224:1080:1199": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -7270,7 +7165,7 @@
   },
   "1224:1081:1212": {
     "inputs": {
-      "noise_seed": 30672368144768
+      "noise_seed": 1026536496009387
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -7281,7 +7176,7 @@
   },
   "1224:1081:1213": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -7293,7 +7188,7 @@
   },
   "1224:1081:1214": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -7339,7 +7234,7 @@
   },
   "1224:1081:1217": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -7632,7 +7527,7 @@
   },
   "1747:1578:1615": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -7643,7 +7538,7 @@
   },
   "1747:1578:1616": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -7655,7 +7550,7 @@
   },
   "1747:1578:1617": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -7701,7 +7596,7 @@
   },
   "1747:1578:1620": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -7950,7 +7845,7 @@
   },
   "1747:1581:1632": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -7961,7 +7856,7 @@
   },
   "1747:1581:1633": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -7973,7 +7868,7 @@
   },
   "1747:1581:1634": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -8019,7 +7914,7 @@
   },
   "1747:1581:1637": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -8297,7 +8192,7 @@
   },
   "1747:1586:1649": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -8308,7 +8203,7 @@
   },
   "1747:1586:1650": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -8320,7 +8215,7 @@
   },
   "1747:1586:1651": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -8366,7 +8261,7 @@
   },
   "1747:1586:1654": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -8582,7 +8477,7 @@
   },
   "1747:1587:1666": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -8593,7 +8488,7 @@
   },
   "1747:1587:1667": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -8605,7 +8500,7 @@
   },
   "1747:1587:1668": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -8651,7 +8546,7 @@
   },
   "1747:1587:1671": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -8932,7 +8827,7 @@
   },
   "1747:1592:1683": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -8943,7 +8838,7 @@
   },
   "1747:1592:1684": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -8955,7 +8850,7 @@
   },
   "1747:1592:1685": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -9001,7 +8896,7 @@
   },
   "1747:1592:1688": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -9217,7 +9112,7 @@
   },
   "1747:1593:1700": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -9228,7 +9123,7 @@
   },
   "1747:1593:1701": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -9240,7 +9135,7 @@
   },
   "1747:1593:1702": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -9286,7 +9181,7 @@
   },
   "1747:1593:1705": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -9649,7 +9544,7 @@
   },
   "1747:1603:1717": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -9660,7 +9555,7 @@
   },
   "1747:1603:1718": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -9672,7 +9567,7 @@
   },
   "1747:1603:1719": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -9718,7 +9613,7 @@
   },
   "1747:1603:1722": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {
@@ -9934,7 +9829,7 @@
   },
   "1747:1604:1735": {
     "inputs": {
-      "noise_seed": 900452560035493
+      "noise_seed": 920605740576144
     },
     "class_type": "RandomNoise",
     "_meta": {
@@ -9945,7 +9840,7 @@
   },
   "1747:1604:1736": {
     "inputs": {
-      "unet_name": "flux-2-klein-base-9b.safetensors",
+      "unet_name": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
       "weight_dtype": "default"
     },
     "class_type": "UNETLoader",
@@ -9957,7 +9852,7 @@
   },
   "1747:1604:1737": {
     "inputs": {
-      "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
       "type": "flux2",
       "device": "default"
     },
@@ -10003,7 +9898,7 @@
   },
   "1747:1604:1740": {
     "inputs": {
-      "vae_name": "flux2-vae.safetensors"
+      "vae_name": "full_encoder_small_decoder.safetensors"
     },
     "class_type": "VAELoader",
     "_meta": {

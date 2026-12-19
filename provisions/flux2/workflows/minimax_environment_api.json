@@ -1,0 +1,428 @@
+{
+  "598": {
+    "inputs": {
+      "vae_name": "Z-Image_half_natural_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "600": {
+    "inputs": {
+      "unet_name": "zImageTurboNSFW_90BF16FP8.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "601": {
+    "inputs": {
+      "model_name": "RealESRGAN_x2plus.pth"
+    },
+    "class_type": "UpscaleModelLoader",
+    "_meta": {
+      "title": "Load Upscale Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "603": {
+    "inputs": {
+      "prompt": "Analyze the subject in <Image 1> and create a highly detailed environmental description for image generation. Remove the subject, only add a detailed background description based on the subjects preceived personality type. Create a unique wood themed interior room in her house, decorated in a way that would suit her style. Return only the prompt as plain text. Do not return any other information.",
+      "max_length": 128,
+      "sampling_mode": "on",
+      "sampling_mode.temperature": 0.75,
+      "sampling_mode.top_k": 45,
+      "sampling_mode.top_p": 0.95,
+      "sampling_mode.min_p": 0.05,
+      "sampling_mode.repetition_penalty": 1.05,
+      "sampling_mode.seed": 0,
+      "sampling_mode.presence_penalty": 0,
+      "thinking": false,
+      "use_default_template": true,
+      "mtp": "auto",
+      "clip": [
+        "613",
+        0
+      ],
+      "image": [
+        "612:16",
+        0
+      ]
+    },
+    "class_type": "TextGenerate",
+    "_meta": {
+      "title": "Generate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "604": {
+    "inputs": {
+      "clip_name": "qwen3-4b-heretic_int8.safetensors",
+      "type": "lumina2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "605": {
+    "inputs": {
+      "seed": 130509478196745,
+      "steps": 20,
+      "cfg": 1,
+      "sampler_name": "lcm",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "624",
+        0
+      ],
+      "positive": [
+        "606",
+        0
+      ],
+      "negative": [
+        "608",
+        0
+      ],
+      "latent_image": [
+        "609",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "606": {
+    "inputs": {
+      "text": [
+        "623",
+        0
+      ],
+      "clip": [
+        "604",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "607": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "604",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "608": {
+    "inputs": {
+      "conditioning": [
+        "607",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Conditioning Zero Out",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "609": {
+    "inputs": {
+      "resolution": "1024x1024 ( 1:1 )",
+      "batch_size": 1
+    },
+    "class_type": "ZImageLatent",
+    "_meta": {
+      "title": "ZImageLatent",
+      "cnr_id": "zimagelatent",
+      "aux_id": "HellerCommaA/ComfyUI-ZImageLatent",
+      "ver": "5dd91d71bff801e5cb1daa56ca5f85d08490e089"
+    }
+  },
+  "611": {
+    "inputs": {
+      "samples": [
+        "605",
+        0
+      ],
+      "vae": [
+        "598",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "613": {
+    "inputs": {
+      "clip_name": "qwen3-4b-heretic_int8.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "614": {
+    "inputs": {
+      "text": [
+        "603",
+        0
+      ],
+      "clip": [
+        "604",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "615": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "604",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "616": {
+    "inputs": {
+      "seed": 290825245596733,
+      "steps": 20,
+      "cfg": 1,
+      "sampler_name": "lcm",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "600",
+        0
+      ],
+      "positive": [
+        "614",
+        0
+      ],
+      "negative": [
+        "618",
+        0
+      ],
+      "latent_image": [
+        "617",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "617": {
+    "inputs": {
+      "resolution": "1024x1024 ( 1:1 )",
+      "batch_size": 1
+    },
+    "class_type": "ZImageLatent",
+    "_meta": {
+      "title": "ZImageLatent",
+      "cnr_id": "zimagelatent",
+      "aux_id": "HellerCommaA/ComfyUI-ZImageLatent",
+      "ver": "5dd91d71bff801e5cb1daa56ca5f85d08490e089"
+    }
+  },
+  "618": {
+    "inputs": {
+      "conditioning": [
+        "615",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Conditioning Zero Out",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "619": {
+    "inputs": {
+      "samples": [
+        "616",
+        0
+      ],
+      "vae": [
+        "598",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "620": {
+    "inputs": {
+      "upscale_model": [
+        "601",
+        0
+      ],
+      "image": [
+        "619",
+        0
+      ]
+    },
+    "class_type": "ImageUpscaleWithModel",
+    "_meta": {
+      "title": "Upscale Image (using Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "623": {
+    "inputs": {},
+    "class_type": "Node_Elvish",
+    "_meta": {
+      "title": "Eve Elvish"
+    }
+  },
+  "624": {
+    "inputs": {
+      "max_gpus": 2,
+      "model": [
+        "600",
+        0
+      ]
+    },
+    "class_type": "MultiGPU_WorkUnits",
+    "_meta": {
+      "title": "MultiGPU CFG Split",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "625": {
+    "inputs": {
+      "images": [
+        "620",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "612:13": {
+    "inputs": {
+      "bg_removal_model": [
+        "612:14",
+        0
+      ],
+      "image": [
+        "611",
+        0
+      ]
+    },
+    "class_type": "RemoveBackground",
+    "_meta": {
+      "title": "Remove Background",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "612:14": {
+    "inputs": {
+      "bg_removal_name": "birefnet.safetensors"
+    },
+    "class_type": "LoadBackgroundRemovalModel",
+    "_meta": {
+      "title": "Load Background Removal Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "612:15": {
+    "inputs": {
+      "mask": [
+        "612:13",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "Invert Mask",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "612:16": {
+    "inputs": {
+      "image": [
+        "611",
+        0
+      ],
+      "alpha": [
+        "612:15",
+        0
+      ]
+    },
+    "class_type": "JoinImageWithAlpha",
+    "_meta": {
+      "title": "Join Image with Alpha",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  }
+}
