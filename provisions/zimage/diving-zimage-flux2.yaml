@@ -58,6 +58,10 @@ downloads:
   # Workflow
   - url: https://develephant.com/provisions/zimage/workflows/diving_zimage_basic_job.json
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/diving_zimage_basic_job.json
+  - url: https://develephant.com/provisions/zimage/workflows/chibix_zimage_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/chibix_zimage_job.json
+  - url: https://develephant.com/provisions/zimage/workflows/stylized_3d_zimage_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/stylized_3d_zimage_job.json
   - url: https://develephant.com/provisions/zimage/workflows/twinsheet_generator_job.json
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/twinsheet_generator_job.json
   - url: https://huggingface.co/develephant/Flux2/resolve/main/workflows/storytime_flux_job.json
