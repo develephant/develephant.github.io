@@ -11,8 +11,8 @@ downloads:
   # Diffusion model
   - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
-  - url: https://huggingface.co/develephant/Flux2/resolve/main/diffusion_models/flux-2-klein-9b.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/flux-2-klein-9b.safetensors
+  - url: https://huggingface.co/develephant/Flux2/resolve/main/diffusion_models/flux-2-klein-9b-fp8.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/flux-2-klein-9b-fp8.safetensors
   # Text encoder
   - url: https://huggingface.co/develephant/ZImage/resolve/main/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
