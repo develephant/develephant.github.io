@@ -46,6 +46,8 @@ downloads:
   - url: "https://develephant.com/provisions/graphs/FFL Clip Renderer.json"
     dest: "${WORKSPACE:-/workspace}/ComfyUI/user/default/subgraphs/FFL Clip Renderer.json"
   # Minimax workflows
+  - url: https://develephant.com/provisions/minimax/workflows/minimax_ffl_render_single_b_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_ffl_render_single_b_job.json
   - url: https://develephant.com/provisions/minimax/workflows/minimax_h3_multiframe_reference_job.json
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_h3_multiframe_reference_job.json
   - url: https://develephant.com/provisions/minimax/workflows/minimax_ffl_render_single_job.json
@@ -62,3 +64,4 @@ downloads:
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/minimax_six_panel_b_job.json
   - url: https://develephant.com/provisions/minimax/workflows/video_pika_h3_flex_ref2va_job.json
     dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/video_pika_h3_flex_ref2va_job.json
+

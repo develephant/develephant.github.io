@@ -1,0 +1,504 @@
+{
+  "989": {
+    "inputs": {
+      "image": "set2_00003_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "First",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "990": {
+    "inputs": {
+      "image": "set2_00004_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Last",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "993": {
+    "inputs": {
+      "value": "fundy/film"
+    },
+    "class_type": "PrimitiveString",
+    "_meta": {
+      "title": "Prefix",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "995": {
+    "inputs": {
+      "filename_prefix": [
+        "993",
+        0
+      ],
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "781:987",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "781:779": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "width": [
+        "781:605",
+        0
+      ],
+      "height": [
+        "781:605",
+        1
+      ],
+      "crop": "disabled",
+      "image": [
+        "989",
+        0
+      ]
+    },
+    "class_type": "ImageScale",
+    "_meta": {
+      "title": "Upscale Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "781:605": {
+    "inputs": {
+      "aspect_ratio": "16:9 (Widescreen)",
+      "megapixels": 1.000000000000039,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "781:600:11": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:55": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:56": {
+    "inputs": {
+      "samples": [
+        "781:600:14",
+        0
+      ],
+      "vae": [
+        "781:600:55",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:10": {
+    "inputs": {
+      "samples": [
+        "781:600:14",
+        0
+      ],
+      "vae": [
+        "781:600:11",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:17": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:9": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "781:600:123",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "781:600:122",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:14": {
+    "inputs": {
+      "noise": [
+        "781:600:15",
+        0
+      ],
+      "guider": [
+        "781:600:16",
+        0
+      ],
+      "sampler": [
+        "781:600:17",
+        0
+      ],
+      "sigmas": [
+        "781:600:9",
+        0
+      ],
+      "latent_image": [
+        "781:600:104",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:16": {
+    "inputs": {
+      "model": [
+        "781:600:122",
+        0
+      ],
+      "conditioning": [
+        "781:600:104",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:6": {
+    "inputs": {
+      "unet_name": "diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:57": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:15": {
+    "inputs": {
+      "noise_seed": 330717197728938
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:91": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "781:600:10",
+        0
+      ],
+      "audio": [
+        "781:600:56",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:104": {
+    "inputs": {
+      "prompt": [
+        "781:988",
+        0
+      ],
+      "width": [
+        "781:605",
+        0
+      ],
+      "height": [
+        "781:605",
+        1
+      ],
+      "length": [
+        "781:600:107",
+        1
+      ],
+      "clip": [
+        "781:600:57",
+        0
+      ],
+      "vae": [
+        "781:600:11",
+        0
+      ],
+      "first_frame": [
+        "781:779",
+        0
+      ],
+      "last_frame": [
+        "781:780",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:107": {
+    "inputs": {
+      "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17",
+      "values.a": [
+        "781:600:111",
+        0
+      ]
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:111": {
+    "inputs": {
+      "value": 11
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:121": {
+    "inputs": {
+      "lora_name": "minimax_h3_ref2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "781:600:6",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:122": {
+    "inputs": {
+      "switch": [
+        "781:600:126",
+        0
+      ],
+      "on_false": [
+        "781:600:6",
+        0
+      ],
+      "on_true": [
+        "781:600:121",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:123": {
+    "inputs": {
+      "switch": [
+        "781:600:126",
+        0
+      ],
+      "on_false": [
+        "781:600:124",
+        0
+      ],
+      "on_true": [
+        "781:600:125",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:124": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:125": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:600:126": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "781:780": {
+    "inputs": {
+      "upscale_method": "nearest-exact",
+      "width": [
+        "781:605",
+        0
+      ],
+      "height": [
+        "781:605",
+        1
+      ],
+      "crop": "disabled",
+      "image": [
+        "990",
+        0
+      ]
+    },
+    "class_type": "ImageScale",
+    "_meta": {
+      "title": "Upscale Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "781:987": {
+    "inputs": {
+      "filename_prefix": "video/scene_1",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "781:600:91",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "781:988": {
+    "inputs": {
+      "string_a": "the girl is giving the viewer her full attention with her body, she is slightly bashful, yet sexually confident, using sensual movements and teasing glaces. she is shyly quiet. simulated sex is implied.",
+      "string_b": "eye contact, fondling of breasts. slow steady-cam movements invite the viewer to experience the image as if present. vouyeristic, explicit content allowed, detailed, anatomically correct, detailed face and eyes, positive vibes, nsfw.",
+      "delimiter": " . "
+    },
+    "class_type": "StringConcatenate",
+    "_meta": {
+      "title": "Concatenate Text",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  }
+}
