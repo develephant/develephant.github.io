@@ -1,0 +1,65 @@
+version: 1
+auth:
+  huggingface:
+    token_env: HF_TOKEN
+git_repos:
+  - url: https://github.com/HellerCommaA/ComfyUI-ZImageLatent.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI-ZImageLatent
+  - url: https://github.com/Chaoses-Ib/ComfyUI_Ib_CustomNodes.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI_Ib_CustomNodes 
+  - url: https://github.com/rookiestar28/ComfyUI-LongCat-Avatar.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI-LongCat-Avatar
+    post_commands:
+      - "uv pip install --no-cache --python /venv/main/bin/python -r requirements.txt" 
+downloads:
+  # Diffusion model
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
+  - url: https://huggingface.co/develephant/LongCat-Video-Avatar/resolve/main/diffusion_models/longcat-avatar-1.6_int8_convrot.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/longcat-avatar-1.6_int8_convrot.safetensors
+  # Text encoder
+  - url: https://huggingface.co/develephant/Qwen/resolve/main/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+  - url: https://huggingface.co/develephant/LongCat-Video-Avatar/resolve/main/text_encoders/umt5_xxl_int8_convrot.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/umt5_xxl_int8_convrot.safetensors
+  # Audio encoder
+  - url: https://huggingface.co/develephant/LongCat-Video-Avatar/resolve/main/audio_encoders/whisper_large_v3_encoder_fp16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/audio_encoders/whisper_large_v3_encoder_fp16.safetensors
+  # VAE
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_half_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_half_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_clear_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_clear_vae.safetensors
+  - url: https://huggingface.co/develephant/LongCat-Video-Avatar/resolve/main/vae/wan_2.1_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/wan_2.1_vae.safetensors
+  # Upscaler
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/upscale_models/RealESRGAN_x2plus.pth
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/upscale_models/RealESRGAN_x2plus.pth
+  # Background removal
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/background_removal/birefnet.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/background_removal/birefnet.safetensors
+  # Loras
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/loras/Stylized_3D_ZIT.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/Stylized_3D_ZIT.safetensors
+  - url: https://huggingface.co/develephant/LongCat-Video-Avatar/resolve/main/loras/longcat-avatar-1.6_dmd_lora_rank128_bf16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/longcat-avatar-1.6_dmd_lora_rank128_bf16.safetensors
+  - url: https://huggingface.co/develephant/LongCat-Video-Avatar/resolve/main/loras/longcat-avatar-1.6_opsd_lora_rank128_bf16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/longcat-avatar-1.6_opsd_lora_rank128_bf16.safetensors
+  # Eve
+  - url: https://huggingface.co/develephant/Eve-Nodes
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Nodes
+  - url: https://huggingface.co/develephant/Eve-Click
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Click
+  - url: https://huggingface.co/develephant/Eve-Pumps
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Pumps
+  # Workflow
+  - url: https://develephant.com/provisions/zimage/workflows/diving_zimage_basic_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/diving_zimage_basic_job.json
+  - url: https://develephant.com/provisions/zimage/workflows/chibix_zimage_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/chibix_zimage_job.json
+  - url: https://develephant.com/provisions/zimage/workflows/stylized_3d_zimage_job.json
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/workflows/stylized_3d_zimage_job.json
+
+    
