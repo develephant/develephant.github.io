@@ -1,0 +1,3294 @@
+{
+  "1542": {
+    "inputs": {
+      "image": "ComfyUI_temp_vjmnn_00035_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1612": {
+    "inputs": {
+      "codec": "auto",
+      "videos.video0": [
+        "1613",
+        0
+      ],
+      "videos.video1": [
+        "1614",
+        0
+      ],
+      "videos.video2": [
+        "1615",
+        0
+      ],
+      "videos.video3": [
+        "1615",
+        0
+      ],
+      "videos.video4": [
+        "1661",
+        0
+      ],
+      "videos.video5": [
+        "1690:1666:1679",
+        0
+      ],
+      "videos.video6": [
+        "1715:1691:1704",
+        0
+      ]
+    },
+    "class_type": "ConcatenateVideo",
+    "_meta": {
+      "title": "Concatenate Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1613": {
+    "inputs": {
+      "start_time": 2,
+      "duration": 13,
+      "strict_duration": false,
+      "video": [
+        "1541:1459:1472",
+        0
+      ]
+    },
+    "class_type": "Video Slice",
+    "_meta": {
+      "title": "Trim Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1614": {
+    "inputs": {
+      "start_time": 2,
+      "duration": 13,
+      "strict_duration": false,
+      "video": [
+        "1568:1544:1557",
+        0
+      ]
+    },
+    "class_type": "Video Slice",
+    "_meta": {
+      "title": "Trim Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1615": {
+    "inputs": {
+      "start_time": 2,
+      "duration": 13,
+      "strict_duration": false,
+      "video": [
+        "1611:1587:1600",
+        0
+      ]
+    },
+    "class_type": "Video Slice",
+    "_meta": {
+      "title": "Trim Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1616": {
+    "inputs": {
+      "filename_prefix": "video/ComfyUI",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video": [
+        "1612",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1660": {
+    "inputs": {
+      "seed": 9
+    },
+    "class_type": "SeedNode",
+    "_meta": {
+      "title": "Seed",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1661": {
+    "inputs": {
+      "start_time": 2,
+      "duration": 13,
+      "strict_duration": false,
+      "video": [
+        "1659:1635:1648",
+        0
+      ]
+    },
+    "class_type": "Video Slice",
+    "_meta": {
+      "title": "Trim Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1662": {
+    "inputs": {
+      "num_frames": 1,
+      "strategy": "uniform",
+      "seed": 942786696409757,
+      "video": [
+        "1541:1459:1472",
+        0
+      ]
+    },
+    "class_type": "VideoFrameSample",
+    "_meta": {
+      "title": "Sample Video Frame",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1663": {
+    "inputs": {
+      "num_frames": 1,
+      "strategy": "uniform",
+      "seed": 877939673378691,
+      "video": [
+        "1568:1544:1557",
+        0
+      ]
+    },
+    "class_type": "VideoFrameSample",
+    "_meta": {
+      "title": "Sample Video Frame",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1664": {
+    "inputs": {
+      "num_frames": 1,
+      "strategy": "uniform",
+      "seed": 271833733304267,
+      "video": [
+        "1611:1587:1600",
+        0
+      ]
+    },
+    "class_type": "VideoFrameSample",
+    "_meta": {
+      "title": "Sample Video Frame",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1665": {
+    "inputs": {
+      "num_frames": 1,
+      "strategy": "uniform",
+      "seed": 856889464336562,
+      "video": [
+        "1659:1635:1648",
+        0
+      ]
+    },
+    "class_type": "VideoFrameSample",
+    "_meta": {
+      "title": "Sample Video Frame",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1716": {
+    "inputs": {
+      "video": [
+        "1662",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents",
+    "_meta": {
+      "title": "Get Video Components",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1717": {
+    "inputs": {
+      "video": [
+        "1663",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents",
+    "_meta": {
+      "title": "Get Video Components",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1718": {
+    "inputs": {
+      "video": [
+        "1664",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents",
+    "_meta": {
+      "title": "Get Video Components",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1719": {
+    "inputs": {
+      "video": [
+        "1665",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents",
+    "_meta": {
+      "title": "Get Video Components",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1586:1569": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1570": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1586:1584",
+        0
+      ],
+      "height": [
+        "1586:1584",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1571": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1586:1575",
+        0
+      ],
+      "positive": [
+        "1586:1583",
+        0
+      ],
+      "negative": [
+        "1586:1581",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1572": {
+    "inputs": {
+      "noise": [
+        "1586:1574",
+        0
+      ],
+      "guider": [
+        "1586:1571",
+        0
+      ],
+      "sampler": [
+        "1586:1569",
+        0
+      ],
+      "sigmas": [
+        "1586:1570",
+        0
+      ],
+      "latent_image": [
+        "1586:1580",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1573": {
+    "inputs": {
+      "samples": [
+        "1586:1572",
+        0
+      ],
+      "vae": [
+        "1586:1579",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1574": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1575": {
+    "inputs": {
+      "unet_name": "flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1576": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1577": {
+    "inputs": {
+      "text": "upper-body, solo-focus, sexy-attention, front view, eye-level, low-angle, medium shot.",
+      "clip": [
+        "1586:1576",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1578": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1586:1576",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1579": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1580": {
+    "inputs": {
+      "width": [
+        "1586:1584",
+        0
+      ],
+      "height": [
+        "1586:1584",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1581": {
+    "inputs": {
+      "conditioning": [
+        "1586:1578",
+        0
+      ],
+      "latent": [
+        "1586:1582",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1582": {
+    "inputs": {
+      "pixels": [
+        "1542",
+        0
+      ],
+      "vae": [
+        "1586:1579",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1583": {
+    "inputs": {
+      "conditioning": [
+        "1586:1577",
+        0
+      ],
+      "latent": [
+        "1586:1582",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1586:1584": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.40000000000000013,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1634:1617": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1618": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1634:1632",
+        0
+      ],
+      "height": [
+        "1634:1632",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1619": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1634:1623",
+        0
+      ],
+      "positive": [
+        "1634:1631",
+        0
+      ],
+      "negative": [
+        "1634:1629",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1620": {
+    "inputs": {
+      "noise": [
+        "1634:1622",
+        0
+      ],
+      "guider": [
+        "1634:1619",
+        0
+      ],
+      "sampler": [
+        "1634:1617",
+        0
+      ],
+      "sigmas": [
+        "1634:1618",
+        0
+      ],
+      "latent_image": [
+        "1634:1628",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1621": {
+    "inputs": {
+      "samples": [
+        "1634:1620",
+        0
+      ],
+      "vae": [
+        "1634:1627",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1622": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1623": {
+    "inputs": {
+      "unet_name": "flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1624": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1625": {
+    "inputs": {
+      "text": "face, solo-focus, sexy-attention, front view, eye-level, close up shot, ",
+      "clip": [
+        "1634:1624",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1626": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1634:1624",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1627": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1628": {
+    "inputs": {
+      "width": [
+        "1634:1632",
+        0
+      ],
+      "height": [
+        "1634:1632",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1629": {
+    "inputs": {
+      "conditioning": [
+        "1634:1626",
+        0
+      ],
+      "latent": [
+        "1634:1630",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1630": {
+    "inputs": {
+      "pixels": [
+        "1542",
+        0
+      ],
+      "vae": [
+        "1634:1627",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1631": {
+    "inputs": {
+      "conditioning": [
+        "1634:1625",
+        0
+      ],
+      "latent": [
+        "1634:1630",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1634:1632": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.40000000000000013,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1540:1096": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1097": {
+    "inputs": {
+      "steps": 20,
+      "width": [
+        "1540:1111",
+        0
+      ],
+      "height": [
+        "1540:1111",
+        1
+      ]
+    },
+    "class_type": "Flux2Scheduler",
+    "_meta": {
+      "title": "Flux2Scheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1098": {
+    "inputs": {
+      "cfg": 5,
+      "model": [
+        "1540:1102",
+        0
+      ],
+      "positive": [
+        "1540:1110",
+        0
+      ],
+      "negative": [
+        "1540:1108",
+        0
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1099": {
+    "inputs": {
+      "noise": [
+        "1540:1101",
+        0
+      ],
+      "guider": [
+        "1540:1098",
+        0
+      ],
+      "sampler": [
+        "1540:1096",
+        0
+      ],
+      "sigmas": [
+        "1540:1097",
+        0
+      ],
+      "latent_image": [
+        "1540:1107",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1100": {
+    "inputs": {
+      "samples": [
+        "1540:1099",
+        0
+      ],
+      "vae": [
+        "1540:1106",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1101": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1102": {
+    "inputs": {
+      "unet_name": "flux-2-klein-9b-fp8.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1103": {
+    "inputs": {
+      "clip_name": "qwen3-8b-heretic_int8.safetensors",
+      "type": "flux2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1104": {
+    "inputs": {
+      "text": "upper-body, viewer attention, front view, eye-level, medium shot.",
+      "clip": [
+        "1540:1103",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1105": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1540:1103",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1106": {
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1107": {
+    "inputs": {
+      "width": [
+        "1540:1111",
+        0
+      ],
+      "height": [
+        "1540:1111",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyFlux2LatentImage",
+    "_meta": {
+      "title": "Empty Flux 2 Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1108": {
+    "inputs": {
+      "conditioning": [
+        "1540:1105",
+        0
+      ],
+      "latent": [
+        "1540:1109",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1109": {
+    "inputs": {
+      "pixels": [
+        "1542",
+        0
+      ],
+      "vae": [
+        "1540:1106",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1110": {
+    "inputs": {
+      "conditioning": [
+        "1540:1104",
+        0
+      ],
+      "latent": [
+        "1540:1109",
+        0
+      ]
+    },
+    "class_type": "ReferenceLatent",
+    "_meta": {
+      "title": "Set Reference Latent",
+      "cnr_id": "comfy-core",
+      "ver": "0.8.2"
+    }
+  },
+  "1540:1111": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.40000000000000013,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1611:1587:1589": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1590": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1591": {
+    "inputs": {
+      "samples": [
+        "1611:1587:1595",
+        0
+      ],
+      "vae": [
+        "1611:1587:1590",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1592": {
+    "inputs": {
+      "samples": [
+        "1611:1587:1595",
+        0
+      ],
+      "vae": [
+        "1611:1587:1589",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1593": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1594": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "1611:1587:1606",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "1611:1587:1605",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1595": {
+    "inputs": {
+      "noise": [
+        "1611:1587:1599",
+        0
+      ],
+      "guider": [
+        "1611:1587:1596",
+        0
+      ],
+      "sampler": [
+        "1611:1587:1593",
+        0
+      ],
+      "sigmas": [
+        "1611:1587:1594",
+        0
+      ],
+      "latent_image": [
+        "1611:1587:1601",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1596": {
+    "inputs": {
+      "model": [
+        "1611:1587:1605",
+        0
+      ],
+      "conditioning": [
+        "1611:1587:1601",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1597": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1598": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1599": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1600": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "1611:1587:1592",
+        0
+      ],
+      "audio": [
+        "1611:1587:1591",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1601": {
+    "inputs": {
+      "prompt": "the subject is flirting and teasing the viewer sexually with her body and sexy expressions. sexy attention. explicit adult contnent. gyrating hips, fondling breasts, orgasmic expression, slow and steady dynamic camera movements.",
+      "width": [
+        "1611:1588",
+        0
+      ],
+      "height": [
+        "1611:1588",
+        1
+      ],
+      "length": [
+        "1611:1587:1602",
+        1
+      ],
+      "clip": [
+        "1611:1587:1598",
+        0
+      ],
+      "vae": [
+        "1611:1587:1589",
+        0
+      ],
+      "first_frame": [
+        "1586:1573",
+        0
+      ],
+      "last_frame": [
+        "1634:1621",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1602": {
+    "inputs": {
+      "expression": "max(5, round(a * b)) + (5 - (max(5, round(a * b)) % 17)) % 17",
+      "values.a": [
+        "1611:1587:1603",
+        0
+      ],
+      "values.b": 15
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1603": {
+    "inputs": {
+      "value": 13.49999999999997
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1604": {
+    "inputs": {
+      "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1611:1587:1597",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1605": {
+    "inputs": {
+      "switch": [
+        "1611:1587:1609",
+        0
+      ],
+      "on_false": [
+        "1611:1587:1597",
+        0
+      ],
+      "on_true": [
+        "1611:1587:1604",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1606": {
+    "inputs": {
+      "switch": [
+        "1611:1587:1609",
+        0
+      ],
+      "on_false": [
+        "1611:1587:1607",
+        0
+      ],
+      "on_true": [
+        "1611:1587:1608",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1607": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1608": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1587:1609": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1611:1588": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4000000000000392,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1541:1459:1461": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1462": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1463": {
+    "inputs": {
+      "samples": [
+        "1541:1459:1467",
+        0
+      ],
+      "vae": [
+        "1541:1459:1462",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1464": {
+    "inputs": {
+      "samples": [
+        "1541:1459:1467",
+        0
+      ],
+      "vae": [
+        "1541:1459:1461",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1465": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1466": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "1541:1459:1478",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "1541:1459:1477",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1467": {
+    "inputs": {
+      "noise": [
+        "1541:1459:1471",
+        0
+      ],
+      "guider": [
+        "1541:1459:1468",
+        0
+      ],
+      "sampler": [
+        "1541:1459:1465",
+        0
+      ],
+      "sigmas": [
+        "1541:1459:1466",
+        0
+      ],
+      "latent_image": [
+        "1541:1459:1473",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1468": {
+    "inputs": {
+      "model": [
+        "1541:1459:1477",
+        0
+      ],
+      "conditioning": [
+        "1541:1459:1473",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1469": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1470": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1471": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1472": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "1541:1459:1464",
+        0
+      ],
+      "audio": [
+        "1541:1459:1463",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1473": {
+    "inputs": {
+      "prompt": "the subject is flirting and teasing the viewer sexually with her body and sexy expressions. sexy attention. explicit adult contnent. gyrating hips, fondling breasts, orgasmic expression, slow and steady dynamic camera movements.",
+      "width": [
+        "1541:1460",
+        0
+      ],
+      "height": [
+        "1541:1460",
+        1
+      ],
+      "length": [
+        "1541:1459:1474",
+        1
+      ],
+      "clip": [
+        "1541:1459:1470",
+        0
+      ],
+      "vae": [
+        "1541:1459:1461",
+        0
+      ],
+      "first_frame": [
+        "1542",
+        0
+      ],
+      "last_frame": [
+        "1540:1100",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1474": {
+    "inputs": {
+      "expression": "max(5, round(a * b)) + (5 - (max(5, round(a * b)) % 17)) % 17",
+      "values.a": [
+        "1541:1459:1475",
+        0
+      ],
+      "values.b": 15
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1475": {
+    "inputs": {
+      "value": 13.49999999999997
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1476": {
+    "inputs": {
+      "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1541:1459:1469",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1477": {
+    "inputs": {
+      "switch": [
+        "1541:1459:1481",
+        0
+      ],
+      "on_false": [
+        "1541:1459:1469",
+        0
+      ],
+      "on_true": [
+        "1541:1459:1476",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1478": {
+    "inputs": {
+      "switch": [
+        "1541:1459:1481",
+        0
+      ],
+      "on_false": [
+        "1541:1459:1479",
+        0
+      ],
+      "on_true": [
+        "1541:1459:1480",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1479": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1480": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1459:1481": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1541:1460": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4000000000000392,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1568:1544:1546": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1547": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1548": {
+    "inputs": {
+      "samples": [
+        "1568:1544:1552",
+        0
+      ],
+      "vae": [
+        "1568:1544:1547",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1549": {
+    "inputs": {
+      "samples": [
+        "1568:1544:1552",
+        0
+      ],
+      "vae": [
+        "1568:1544:1546",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1550": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1551": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "1568:1544:1563",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "1568:1544:1562",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1552": {
+    "inputs": {
+      "noise": [
+        "1568:1544:1556",
+        0
+      ],
+      "guider": [
+        "1568:1544:1553",
+        0
+      ],
+      "sampler": [
+        "1568:1544:1550",
+        0
+      ],
+      "sigmas": [
+        "1568:1544:1551",
+        0
+      ],
+      "latent_image": [
+        "1568:1544:1558",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1553": {
+    "inputs": {
+      "model": [
+        "1568:1544:1562",
+        0
+      ],
+      "conditioning": [
+        "1568:1544:1558",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1554": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1555": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1556": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1557": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "1568:1544:1549",
+        0
+      ],
+      "audio": [
+        "1568:1544:1548",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1558": {
+    "inputs": {
+      "prompt": "the subject is flirting and teasing the viewer sexually with her body and sexy expressions. sexy attention. explicit adult contnent. gyrating hips, fondling breasts, orgasmic expression, slow and steady dynamic camera movements.",
+      "width": [
+        "1568:1545",
+        0
+      ],
+      "height": [
+        "1568:1545",
+        1
+      ],
+      "length": [
+        "1568:1544:1559",
+        1
+      ],
+      "clip": [
+        "1568:1544:1555",
+        0
+      ],
+      "vae": [
+        "1568:1544:1546",
+        0
+      ],
+      "first_frame": [
+        "1540:1100",
+        0
+      ],
+      "last_frame": [
+        "1586:1573",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1559": {
+    "inputs": {
+      "expression": "max(5, round(a * b)) + (5 - (max(5, round(a * b)) % 17)) % 17",
+      "values.a": [
+        "1568:1544:1560",
+        0
+      ],
+      "values.b": 15
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1560": {
+    "inputs": {
+      "value": 13.49999999999997
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1561": {
+    "inputs": {
+      "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1568:1544:1554",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1562": {
+    "inputs": {
+      "switch": [
+        "1568:1544:1566",
+        0
+      ],
+      "on_false": [
+        "1568:1544:1554",
+        0
+      ],
+      "on_true": [
+        "1568:1544:1561",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1563": {
+    "inputs": {
+      "switch": [
+        "1568:1544:1566",
+        0
+      ],
+      "on_false": [
+        "1568:1544:1564",
+        0
+      ],
+      "on_true": [
+        "1568:1544:1565",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1564": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1565": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1544:1566": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1568:1545": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4000000000000392,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1690:1666:1668": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1669": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1670": {
+    "inputs": {
+      "samples": [
+        "1690:1666:1674",
+        0
+      ],
+      "vae": [
+        "1690:1666:1669",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1671": {
+    "inputs": {
+      "samples": [
+        "1690:1666:1674",
+        0
+      ],
+      "vae": [
+        "1690:1666:1668",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1672": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1673": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "1690:1666:1685",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "1690:1666:1684",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1674": {
+    "inputs": {
+      "noise": [
+        "1690:1666:1678",
+        0
+      ],
+      "guider": [
+        "1690:1666:1675",
+        0
+      ],
+      "sampler": [
+        "1690:1666:1672",
+        0
+      ],
+      "sigmas": [
+        "1690:1666:1673",
+        0
+      ],
+      "latent_image": [
+        "1690:1666:1680",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1675": {
+    "inputs": {
+      "model": [
+        "1690:1666:1684",
+        0
+      ],
+      "conditioning": [
+        "1690:1666:1680",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1676": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1677": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1678": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1679": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "1690:1666:1671",
+        0
+      ],
+      "audio": [
+        "1690:1666:1670",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1680": {
+    "inputs": {
+      "prompt": "the subject is flirting and teasing the viewer sexually with her body and sexy expressions. sexy attention. explicit adult contnent. gyrating hips, fondling breasts, orgasmic expression, slow and steady dynamic camera movements.",
+      "width": [
+        "1690:1667",
+        0
+      ],
+      "height": [
+        "1690:1667",
+        1
+      ],
+      "length": [
+        "1690:1666:1681",
+        1
+      ],
+      "clip": [
+        "1690:1666:1677",
+        0
+      ],
+      "vae": [
+        "1690:1666:1668",
+        0
+      ],
+      "first_frame": [
+        "1716",
+        0
+      ],
+      "last_frame": [
+        "1718",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1681": {
+    "inputs": {
+      "expression": "max(5, round(a * b)) + (5 - (max(5, round(a * b)) % 17)) % 17",
+      "values.a": [
+        "1690:1666:1682",
+        0
+      ],
+      "values.b": 15
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1682": {
+    "inputs": {
+      "value": 13.49999999999997
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1683": {
+    "inputs": {
+      "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1690:1666:1676",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1684": {
+    "inputs": {
+      "switch": [
+        "1690:1666:1688",
+        0
+      ],
+      "on_false": [
+        "1690:1666:1676",
+        0
+      ],
+      "on_true": [
+        "1690:1666:1683",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1685": {
+    "inputs": {
+      "switch": [
+        "1690:1666:1688",
+        0
+      ],
+      "on_false": [
+        "1690:1666:1686",
+        0
+      ],
+      "on_true": [
+        "1690:1666:1687",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1686": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1687": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1666:1688": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1690:1667": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4000000000000392,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1659:1635:1637": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1638": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1639": {
+    "inputs": {
+      "samples": [
+        "1659:1635:1643",
+        0
+      ],
+      "vae": [
+        "1659:1635:1638",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1640": {
+    "inputs": {
+      "samples": [
+        "1659:1635:1643",
+        0
+      ],
+      "vae": [
+        "1659:1635:1637",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1641": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1642": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "1659:1635:1654",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "1659:1635:1653",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1643": {
+    "inputs": {
+      "noise": [
+        "1659:1635:1647",
+        0
+      ],
+      "guider": [
+        "1659:1635:1644",
+        0
+      ],
+      "sampler": [
+        "1659:1635:1641",
+        0
+      ],
+      "sigmas": [
+        "1659:1635:1642",
+        0
+      ],
+      "latent_image": [
+        "1659:1635:1649",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1644": {
+    "inputs": {
+      "model": [
+        "1659:1635:1653",
+        0
+      ],
+      "conditioning": [
+        "1659:1635:1649",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1645": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1646": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1647": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1648": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "1659:1635:1640",
+        0
+      ],
+      "audio": [
+        "1659:1635:1639",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1649": {
+    "inputs": {
+      "prompt": "the subject is flirting and teasing the viewer sexually with her body and sexy expressions. sexy attention. explicit adult contnent. gyrating hips, fondling breasts, orgasmic expression, slow and steady dynamic camera movements.",
+      "width": [
+        "1659:1636",
+        0
+      ],
+      "height": [
+        "1659:1636",
+        1
+      ],
+      "length": [
+        "1659:1635:1650",
+        1
+      ],
+      "clip": [
+        "1659:1635:1646",
+        0
+      ],
+      "vae": [
+        "1659:1635:1637",
+        0
+      ],
+      "first_frame": [
+        "1634:1621",
+        0
+      ],
+      "last_frame": [
+        "1716",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1650": {
+    "inputs": {
+      "expression": "max(5, round(a * b)) + (5 - (max(5, round(a * b)) % 17)) % 17",
+      "values.a": [
+        "1659:1635:1651",
+        0
+      ],
+      "values.b": 15
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1651": {
+    "inputs": {
+      "value": 13.49999999999997
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1652": {
+    "inputs": {
+      "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1659:1635:1645",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1653": {
+    "inputs": {
+      "switch": [
+        "1659:1635:1657",
+        0
+      ],
+      "on_false": [
+        "1659:1635:1645",
+        0
+      ],
+      "on_true": [
+        "1659:1635:1652",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1654": {
+    "inputs": {
+      "switch": [
+        "1659:1635:1657",
+        0
+      ],
+      "on_false": [
+        "1659:1635:1655",
+        0
+      ],
+      "on_true": [
+        "1659:1635:1656",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1655": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1656": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1635:1657": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1659:1636": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4000000000000392,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  },
+  "1715:1691:1693": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1694": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1695": {
+    "inputs": {
+      "samples": [
+        "1715:1691:1699",
+        0
+      ],
+      "vae": [
+        "1715:1691:1694",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1696": {
+    "inputs": {
+      "samples": [
+        "1715:1691:1699",
+        0
+      ],
+      "vae": [
+        "1715:1691:1693",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1697": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1698": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "1715:1691:1710",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "1715:1691:1709",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1699": {
+    "inputs": {
+      "noise": [
+        "1715:1691:1703",
+        0
+      ],
+      "guider": [
+        "1715:1691:1700",
+        0
+      ],
+      "sampler": [
+        "1715:1691:1697",
+        0
+      ],
+      "sigmas": [
+        "1715:1691:1698",
+        0
+      ],
+      "latent_image": [
+        "1715:1691:1705",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1700": {
+    "inputs": {
+      "model": [
+        "1715:1691:1709",
+        0
+      ],
+      "conditioning": [
+        "1715:1691:1705",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1701": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "fp8_e4m3fn_fast"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1702": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1703": {
+    "inputs": {
+      "noise_seed": [
+        "1660",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1704": {
+    "inputs": {
+      "fps": 15,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "auto",
+      "images": [
+        "1715:1691:1696",
+        0
+      ],
+      "audio": [
+        "1715:1691:1695",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1705": {
+    "inputs": {
+      "prompt": "the subject is flirting and teasing the viewer sexually with her body and sexy expressions. sexy attention. explicit adult contnent. gyrating hips, fondling breasts, orgasmic expression, slow and steady dynamic camera movements.",
+      "width": [
+        "1715:1692",
+        0
+      ],
+      "height": [
+        "1715:1692",
+        1
+      ],
+      "length": [
+        "1715:1691:1706",
+        1
+      ],
+      "clip": [
+        "1715:1691:1702",
+        0
+      ],
+      "vae": [
+        "1715:1691:1693",
+        0
+      ],
+      "first_frame": [
+        "1717",
+        0
+      ],
+      "last_frame": [
+        "1719",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ImageToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Image to Video",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1706": {
+    "inputs": {
+      "expression": "max(5, round(a * b)) + (5 - (max(5, round(a * b)) % 17)) % 17",
+      "values.a": [
+        "1715:1691:1707",
+        0
+      ],
+      "values.b": 15
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1707": {
+    "inputs": {
+      "value": 13.49999999999997
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (duration)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1708": {
+    "inputs": {
+      "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "1715:1691:1701",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1709": {
+    "inputs": {
+      "switch": [
+        "1715:1691:1713",
+        0
+      ],
+      "on_false": [
+        "1715:1691:1701",
+        0
+      ],
+      "on_true": [
+        "1715:1691:1708",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Model)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1710": {
+    "inputs": {
+      "switch": [
+        "1715:1691:1713",
+        0
+      ],
+      "on_false": [
+        "1715:1691:1711",
+        0
+      ],
+      "on_true": [
+        "1715:1691:1712",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1711": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1712": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1691:1713": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)",
+      "cnr_id": "comfy-core",
+      "ver": "0.33.0"
+    }
+  },
+  "1715:1692": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.4000000000000392,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector",
+      "cnr_id": "comfy-core",
+      "ver": "0.43.0"
+    }
+  }
+}
