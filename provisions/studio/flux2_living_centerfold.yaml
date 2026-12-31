@@ -17,6 +17,8 @@ downloads:
   # Text Encoder
   - url: https://huggingface.co/DreamFast/qwen3-8b-heretic/resolve/main/comfyui/qwen3-8b-heretic_int8.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-8b-heretic_int8.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
   # VAE
   - url: https://huggingface.co/develephant/Flux2/resolve/main/vae/flux2-vae.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/flux2-vae.safetensors
