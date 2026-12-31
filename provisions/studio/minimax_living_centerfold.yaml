@@ -8,10 +8,8 @@ git_repos:
 downloads:
   ## MiniMax ##
   # Diffusion Models
-  - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors
-  - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors
+  - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_int8_convrot.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/minimax_h3_fl2va_int8_convrot.safetensors
   # Text Encoder
   - url: https://huggingface.co/DreamFast/qwen3-8b-heretic/resolve/main/comfyui/qwen3-8b-heretic_int8.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-8b-heretic_int8.safetensors
@@ -25,10 +23,6 @@ downloads:
   # LoRA
   - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/pika_h3_flex_fl2va_v1_bf16.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/pika_h3_flex_fl2va_v1_bf16.safetensors
-  - url: https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI/resolve/main/minimax_h3_fl2v_turbo_4step_v1.2_768p_comfyui_resized_avg_rank_64_bf16.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/minimax_h3_fl2v_turbo_4step_v1.2_768p_comfyui_resized_avg_rank_64_bf16.safetensors
-  - url: https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors
-    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/minimax_h3_ref2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors
   # Embeddings
   - url: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/embeddings/minimaxh3_kiss_camera.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/embeddings/minimaxh3_kiss_camera.safetensors
