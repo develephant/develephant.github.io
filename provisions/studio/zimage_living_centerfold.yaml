@@ -10,7 +10,7 @@ git_repos:
 downloads:
   ## ZImage ##
   # Text Encoder
-  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+  - url: https://huggingface.co/develephant/Qwen/resolve/main/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
     dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
   # Diffusion Models
   - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
