@@ -1,0 +1,45 @@
+version: 1
+auth:
+  huggingface:
+    token_env: HF_TOKEN
+git_repos:
+  - url: https://github.com/HellerCommaA/ComfyUI-ZImageLatent.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI-ZImageLatent
+  - url: https://github.com/Chaoses-Ib/ComfyUI_Ib_CustomNodes.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI_Ib_CustomNodes 
+downloads:
+  ## ZImage ##
+  # Text Encoder
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/qwen3-4b-heretic_fp8_e4m3fn.safetensors
+  # Diffusion Models
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/DivingZImageTurbo_v7_fp16.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/diffusion_models/zImageTurboNSFW_80BF16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/zImageTurboNSFW_80BF16.safetensors
+  # VAE
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_half_natural_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_half_natural_vae.safetensors
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/vae/z_image_clear_vae.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/z_image_clear_vae.safetensors
+  # LoRA
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/loras/Stylized_3D_ZIT.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/loras/Stylized_3D_ZIT.safetensors
+  ## Utilities ##
+  # Background removal
+  - url: https://huggingface.co/develephant/Comfy/resolve/main/background_removal/birefnet.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/background_removal/birefnet.safetensors
+  # Upscaler
+  - url: https://huggingface.co/develephant/ZImage/resolve/main/models/upscale_models/RealESRGAN_x2plus.pth
+    dest: "${WORKSPACE:-/workspace}/ComfyUI/models/upscale_models/RealESRGAN_x2plus.pth"
+  # Eve
+  - url: https://huggingface.co/develephant/Eve-Nodes
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Nodes
+  - url: https://huggingface.co/develephant/Eve-Click
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Click
+  - url: https://huggingface.co/develephant/Eve-Pumps
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Pumps
+  - url: https://huggingface.co/develephant/Eve-Comfy-Files
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/
