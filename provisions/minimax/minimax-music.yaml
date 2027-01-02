@@ -1,0 +1,22 @@
+version: 1
+auth:
+  huggingface:
+    token_env: HF_TOKEN
+git_repos:
+  - url: https://github.com/Chaoses-Ib/ComfyUI_Ib_CustomNodes.git
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/ComfyUI_Ib_CustomNodes
+downloads:
+  # Minimax Diffusion
+  - url: https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/diffusion_models/minimax_music3_dit_fp32.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/diffusion_models/minimax_music3_dit_fp32.safetensors
+  # Minimax text encoder
+  - url: https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/text_encoders/minimax_music3_text_encoder_bf16.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/text_encoders/minimax_music3_text_encoder_bf16.safetensors
+  # Minimax VAE
+  - url: https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/main/vae/minimax_music3_dav.safetensors
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/models/vae/minimax_music3_dav.safetensors
+  # Eve
+  - url: https://huggingface.co/develephant/Eve-Pumps
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/custom_nodes/Eve-Pumps
+  - url: https://huggingface.co/develephant/Eve-Comfy-Files
+    dest: ${WORKSPACE:-/workspace}/ComfyUI/user/default/
